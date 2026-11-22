@@ -1,22 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mochy" at "2026-11-17T11:10:54.7427359Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mochy" at "2026-11-22T06:12:21.0040105Z"
 OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 24447 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-11-17T11:10:54Z
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 16504, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
-[Licensing::Module] LicensingClient has failed validation; ignoring
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.18.3+d7ffd15
-  Session Id:              5a9108fc52c64637bb2a084e2f0453c2
-  Correlation Id:          ee3478d1e55f3cc55f83a4c2686aee74
-  External correlation Id: 8866684350393290510
-  Machine Id:              wieF4z9gtSCIuJJfI4uQH+vXB+0=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mochy" (connect: 0.00s, validation: 0.00s, handshake: 0.10s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mochy-notifications" at "2026-11-17T11:10:54.8465471Z"
-[Licensing::Module] Licensing Background thread has ended after 0.10s
+Date: 2026-11-22T06:12:21Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe
@@ -30,9 +19,9 @@ D:/Portofolio/AR Jantung
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-54574
+52885
 -parentPid
-27316
+29448
 -analyticsCloudUserId
 anonymous
 -analyticsLocalProjectId
@@ -94,16 +83,27 @@ D:/Portofolio/AR Jantung
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [24144]  Target information:
+Player connection [29488]  Target information:
 
-Player connection [24144]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 1205696104 [EditorId] 1205696104 [Version] 1048832 [Id] WindowsEditor(7,yusuf) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [29488]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2417841838 [EditorId] 2417841838 [Version] 1048832 [Id] WindowsEditor(7,yusuf) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [24144]  * "[IP] 192.168.56.2 [Port] 0 [Flags] 2 [Guid] 1205696104 [EditorId] 1205696104 [Version] 1048832 [Id] WindowsEditor(7,yusuf) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [29488]  * "[IP] 192.168.56.2 [Port] 0 [Flags] 2 [Guid] 2417841838 [EditorId] 2417841838 [Version] 1048832 [Id] WindowsEditor(7,yusuf) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [24144]  * "[IP] 192.168.84.160 [Port] 0 [Flags] 2 [Guid] 1205696104 [EditorId] 1205696104 [Version] 1048832 [Id] WindowsEditor(7,yusuf) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [29488]  * "[IP] 192.168.134.160 [Port] 0 [Flags] 2 [Guid] 2417841838 [EditorId] 2417841838 [Version] 1048832 [Id] WindowsEditor(7,yusuf) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [24144] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [24144] Host joined alternative multi-casting on [225.0.0.222:34997]...
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 2712, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.1.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+Player connection [29488] Host joined multi-casting on [225.0.0.222:54997]...
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              cbc55abb09774273856a2b214cbdfd85
+  Correlation Id:          51b95f4a87318888a5663a78cfb7fba7
+  External correlation Id: 2231682891481911864
+  Machine Id:              wieF4z9gtSCIuJJfI4uQH+vXB+0=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mochy" (connect: 0.00s, validation: 0.00s, handshake: 0.17s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mochy-notifications" at "2026-11-22T06:12:21.1730154Z"
+[Licensing::Module] Licensing Background thread has ended after 0.17s
+Player connection [29488] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -135,15 +135,8 @@ Initialising UDS system complete:
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
-Serialized file "Assets/Plugins/x86/DSVL.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/libARWrapper.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARWrapper.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/pthreadVC2.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARvideo.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86_64/libAR6.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/Android/support-v4-23.3.0.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Refreshing native plugins compatible for Editor in 47.38 ms, found 10 plugins.
-Preloading 2 native plugins for Editor in 3.68 ms.
+Refreshing native plugins compatible for Editor in 49.74 ms, found 6 plugins.
+Preloading 2 native plugins for Editor in 3.87 ms.
 Initialize engine version: 6000.6.0f1 (f7f8ed4d1e24)
 [EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Resources/UnitySubsystems
@@ -163,13 +156,13 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56128
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56596
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
-Registered in 0.004076 seconds.
+Registered in 0.003234 seconds.
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
@@ -178,24 +171,23 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.815 seconds
-Domain Reload Profiling: 1685ms
-	BeginReloadAssembly (202ms)
-	RebuildCommonClasses (11ms)
+- Finished resetting the current domain, in  1.008 seconds
+Domain Reload Profiling: 2250ms
+	BeginReloadAssembly (577ms)
+	RebuildCommonClasses (8ms)
 	RebuildNativeTypeToScriptingClass (26ms)
-	initialDomainReloadingComplete (110ms)
-	LoadAllAssembliesAndSetupDomain (520ms)
-		LoadAssemblies (194ms)
-		TypeCache.Refresh (356ms)
-			TypeCache.ScanAssembly (334ms)
+	initialDomainReloadingComplete (98ms)
+	LoadAllAssembliesAndSetupDomain (532ms)
+		LoadAssemblies (571ms)
+		TypeCache.Refresh (369ms)
+			TypeCache.ScanAssembly (343ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (817ms)
+	FinalizeReload (1010ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			InitializePlatformSupportModulesInManaged (49ms)
-			BeforeProcessingInitializeOnLoad (188ms)
-			ProcessInitializeOnLoadAttributes (167ms)
-			ProcessInitializeOnLoadMethodAttributes (292ms)
+			InitializePlatformSupportModulesInManaged (59ms)
+			BeforeProcessingInitializeOnLoad (158ms)
+			ProcessInitializeOnLoadAttributes (204ms)
+			ProcessInitializeOnLoadMethodAttributes (461ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -215,384 +207,59 @@ Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory is not a mono symbol file
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Serialized file "Assets/Plugins/x86/DSVL.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/libARWrapper.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARWrapper.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/pthreadVC2.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARvideo.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86_64/libAR6.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/Android/support-v4-23.3.0.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Refreshing native plugins compatible for Editor in 20.82 ms, found 10 plugins.
-Serialized file "Assets/Plugins/x86/DSVL.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/libARWrapper.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARWrapper.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/pthreadVC2.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARvideo.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86_64/libAR6.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/Android/support-v4-23.3.0.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 18.81 ms, found 6 plugins.
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Serialized file "Assets/Plugins/x86/DSVL.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-Microsoft.Win32.RegistryKey:InternalOpenSubKeyCore (string,bool,bool)
-Microsoft.Win32.RegistryKey:OpenSubKey (string,bool)
-System.Environment:GetEnvironmentVariable (string,System.EnvironmentVariableTarget)
-Codice.Utils.PlasticHomeEnvironmentVariable:GetValue ()
-Codice.Utils.UserConfigFolder:GetFolder ()
-Codice.Utils.ConfigurationManager:LoadConfigFile (string)
-Codice.Utils.ConfigurationManager:GetConfigFile (string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string,string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string)
-Codice.Utils.ConfigurationManager:GetInt (string,string)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetColor (string,string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetSourceColor (string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:LoadConfiguration (Codice.CM.Client.Differences.Graphic.ColorConfiguration,string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:Create (string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:.cctor ()
-Unity.PlasticSCM.Editor.Diff.DiffMergeColorThemeSetter:.cctor () (at ./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs:15)
-System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
-UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
-
-[./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs line 15]
-
-Serialized file "Assets/Plugins/x86/libARWrapper.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-Microsoft.Win32.RegistryKey:InternalOpenSubKeyCore (string,bool,bool)
-Microsoft.Win32.RegistryKey:OpenSubKey (string,bool)
-System.Environment:GetEnvironmentVariable (string,System.EnvironmentVariableTarget)
-Codice.Utils.PlasticHomeEnvironmentVariable:GetValue ()
-Codice.Utils.UserConfigFolder:GetFolder ()
-Codice.Utils.ConfigurationManager:LoadConfigFile (string)
-Codice.Utils.ConfigurationManager:GetConfigFile (string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string,string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string)
-Codice.Utils.ConfigurationManager:GetInt (string,string)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetColor (string,string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetSourceColor (string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:LoadConfiguration (Codice.CM.Client.Differences.Graphic.ColorConfiguration,string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:Create (string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:.cctor ()
-Unity.PlasticSCM.Editor.Diff.DiffMergeColorThemeSetter:.cctor () (at ./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs:15)
-System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
-UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
-
-[./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs line 15]
-
-Serialized file "Assets/Plugins/x86/ARWrapper.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-Microsoft.Win32.RegistryKey:InternalOpenSubKeyCore (string,bool,bool)
-Microsoft.Win32.RegistryKey:OpenSubKey (string,bool)
-System.Environment:GetEnvironmentVariable (string,System.EnvironmentVariableTarget)
-Codice.Utils.PlasticHomeEnvironmentVariable:GetValue ()
-Codice.Utils.UserConfigFolder:GetFolder ()
-Codice.Utils.ConfigurationManager:LoadConfigFile (string)
-Codice.Utils.ConfigurationManager:GetConfigFile (string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string,string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string)
-Codice.Utils.ConfigurationManager:GetInt (string,string)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetColor (string,string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetSourceColor (string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:LoadConfiguration (Codice.CM.Client.Differences.Graphic.ColorConfiguration,string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:Create (string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:.cctor ()
-Unity.PlasticSCM.Editor.Diff.DiffMergeColorThemeSetter:.cctor () (at ./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs:15)
-System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
-UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
-
-[./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs line 15]
-
-Serialized file "Assets/Plugins/x86/pthreadVC2.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-Microsoft.Win32.RegistryKey:InternalOpenSubKeyCore (string,bool,bool)
-Microsoft.Win32.RegistryKey:OpenSubKey (string,bool)
-System.Environment:GetEnvironmentVariable (string,System.EnvironmentVariableTarget)
-Codice.Utils.PlasticHomeEnvironmentVariable:GetValue ()
-Codice.Utils.UserConfigFolder:GetFolder ()
-Codice.Utils.ConfigurationManager:LoadConfigFile (string)
-Codice.Utils.ConfigurationManager:GetConfigFile (string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string,string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string)
-Codice.Utils.ConfigurationManager:GetInt (string,string)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetColor (string,string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetSourceColor (string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:LoadConfiguration (Codice.CM.Client.Differences.Graphic.ColorConfiguration,string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:Create (string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:.cctor ()
-Unity.PlasticSCM.Editor.Diff.DiffMergeColorThemeSetter:.cctor () (at ./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs:15)
-System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
-UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
-
-[./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs line 15]
-
-Serialized file "Assets/Plugins/x86/ARvideo.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-Microsoft.Win32.RegistryKey:InternalOpenSubKeyCore (string,bool,bool)
-Microsoft.Win32.RegistryKey:OpenSubKey (string,bool)
-System.Environment:GetEnvironmentVariable (string,System.EnvironmentVariableTarget)
-Codice.Utils.PlasticHomeEnvironmentVariable:GetValue ()
-Codice.Utils.UserConfigFolder:GetFolder ()
-Codice.Utils.ConfigurationManager:LoadConfigFile (string)
-Codice.Utils.ConfigurationManager:GetConfigFile (string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string,string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string)
-Codice.Utils.ConfigurationManager:GetInt (string,string)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetColor (string,string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetSourceColor (string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:LoadConfiguration (Codice.CM.Client.Differences.Graphic.ColorConfiguration,string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:Create (string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:.cctor ()
-Unity.PlasticSCM.Editor.Diff.DiffMergeColorThemeSetter:.cctor () (at ./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs:15)
-System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
-UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
-
-[./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs line 15]
-
-Serialized file "Assets/Plugins/x86_64/libAR6.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-Microsoft.Win32.RegistryKey:InternalOpenSubKeyCore (string,bool,bool)
-Microsoft.Win32.RegistryKey:OpenSubKey (string,bool)
-System.Environment:GetEnvironmentVariable (string,System.EnvironmentVariableTarget)
-Codice.Utils.PlasticHomeEnvironmentVariable:GetValue ()
-Codice.Utils.UserConfigFolder:GetFolder ()
-Codice.Utils.ConfigurationManager:LoadConfigFile (string)
-Codice.Utils.ConfigurationManager:GetConfigFile (string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string,string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string)
-Codice.Utils.ConfigurationManager:GetInt (string,string)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetColor (string,string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetSourceColor (string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:LoadConfiguration (Codice.CM.Client.Differences.Graphic.ColorConfiguration,string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:Create (string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:.cctor ()
-Unity.PlasticSCM.Editor.Diff.DiffMergeColorThemeSetter:.cctor () (at ./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs:15)
-System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
-UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
-
-[./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs line 15]
-
-Serialized file "Assets/Plugins/Android/support-v4-23.3.0.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-Microsoft.Win32.RegistryKey:InternalOpenSubKeyCore (string,bool,bool)
-Microsoft.Win32.RegistryKey:OpenSubKey (string,bool)
-System.Environment:GetEnvironmentVariable (string,System.EnvironmentVariableTarget)
-Codice.Utils.PlasticHomeEnvironmentVariable:GetValue ()
-Codice.Utils.UserConfigFolder:GetFolder ()
-Codice.Utils.ConfigurationManager:LoadConfigFile (string)
-Codice.Utils.ConfigurationManager:GetConfigFile (string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string,string)
-Codice.Utils.ConfigurationManager:GetEntry (string,string)
-Codice.Utils.ConfigurationManager:GetInt (string,string)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetColor (string,string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfigurationStorer:GetSourceColor (string,Codice.CM.Client.Differences.Graphic.ArgbColor)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:LoadConfiguration (Codice.CM.Client.Differences.Graphic.ColorConfiguration,string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:Create (string)
-Codice.CM.Client.Differences.Graphic.ColorConfiguration:.cctor ()
-Unity.PlasticSCM.Editor.Diff.DiffMergeColorThemeSetter:.cctor () (at ./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs:15)
-System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
-UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
-
-[./Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Editor/Diff/DiffMergeColorThemeSetter.cs line 15]
-
-Refreshing native plugins compatible for Editor in 33.41 ms, found 10 plugins.
+Refreshing native plugins compatible for Editor in 11.92 ms, found 6 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.687 seconds
-Domain Reload Profiling: 4053ms
-	BeginReloadAssembly (454ms)
-		DisableScriptedObjects (22ms)
-		CreateAndSetChildDomain (69ms)
-	RebuildCommonClasses (22ms)
-	RebuildNativeTypeToScriptingClass (46ms)
-	initialDomainReloadingComplete (140ms)
-	LoadAllAssembliesAndSetupDomain (1702ms)
-		LoadAssemblies (966ms)
-		TypeCache.Refresh (477ms)
-			TypeCache.ScanAssembly (435ms)
-		AnalyzeDomain (161ms)
-			BuildScriptInfoCaches (153ms)
-			ResolveRequiredComponents (6ms)
-	FinalizeReload (1689ms)
+- Finished resetting the current domain, in  1.742 seconds
+Domain Reload Profiling: 4059ms
+	BeginReloadAssembly (397ms)
+		DisableScriptedObjects (13ms)
+		CreateAndSetChildDomain (66ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (43ms)
+	initialDomainReloadingComplete (132ms)
+	LoadAllAssembliesAndSetupDomain (1730ms)
+		LoadAssemblies (753ms)
+		TypeCache.Refresh (583ms)
+			TypeCache.ScanAssembly (535ms)
+		AnalyzeDomain (198ms)
+			BuildScriptInfoCaches (187ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1745ms)
 		SetupLoadedEditorAssemblies (0ms)
 			LogAssemblyErrors (4ms)
-			InitializePlatformSupportModulesInManaged (10ms)
-			BeforeProcessingInitializeOnLoad (191ms)
-			ProcessInitializeOnLoadAttributes (606ms)
-			ProcessInitializeOnLoadMethodAttributes (425ms)
-			AfterProcessingInitializeOnLoad (12ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			BeforeProcessingInitializeOnLoad (249ms)
+			ProcessInitializeOnLoadAttributes (475ms)
+			ProcessInitializeOnLoadMethodAttributes (428ms)
+			AfterProcessingInitializeOnLoad (20ms)
 			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (14ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
 AcceleratorClientConnectionCallback - disconnected - :0
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Serialized file "Assets/Plugins/x86/DSVL.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/libARWrapper.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARWrapper.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/pthreadVC2.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARvideo.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86_64/libAR6.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/Android/support-v4-23.3.0.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Refreshing native plugins compatible for Editor in 27.41 ms, found 10 plugins.
+Refreshing native plugins compatible for Editor in 22.03 ms, found 6 plugins.
 Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7187 unused Assets / (6.4 MB). Loaded Objects now: 8154.
-Memory consumption went from 361.5 MB to 355.1 MB.
-Total: 18.907200 ms (FindLiveObjects: 1.701700 ms CreateObjectMapping: 1.852800 ms MarkObjects: 11.859200 ms  DeleteObjects: 3.011500 ms)
+Unloading 7168 unused Assets / (6.2 MB). Loaded Objects now: 8156.
+Memory consumption went from 362.0 MB to 355.8 MB.
+Total: 17.554700 ms (FindLiveObjects: 2.096600 ms CreateObjectMapping: 1.666900 ms MarkObjects: 9.346400 ms  DeleteObjects: 3.665700 ms)
 
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
-Serialized file "Assets/Plugins/x86/DSVL.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/libARWrapper.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARWrapper.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/pthreadVC2.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARvideo.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86_64/libAR6.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/Android/support-v4-23.3.0.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Refreshing native plugins compatible for Editor in 19.66 ms, found 10 plugins.
+Refreshing native plugins compatible for Editor in 19.75 ms, found 6 plugins.
 Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 24 unused Assets / (3.2 MB). Loaded Objects now: 8154.
-Memory consumption went from 352.8 MB to 349.6 MB.
-Total: 10.634200 ms (FindLiveObjects: 0.708500 ms CreateObjectMapping: 0.297700 ms MarkObjects: 8.555400 ms  DeleteObjects: 0.670200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-EnvironmentDependencyValues requested are different than current active one (requested -> active):
-  graphicsApiMask: 2048 -> 264192
-========================================================================
-Received Import Request.
-  Time of request: 2026-11-17T11:11:03.7622934Z
-  Time since last request: 7646.1315881999999 seconds.
-  importAddress: GUID: cd8793b617b3709429ea8bab0d0a851b - Path: Assets/Prefabs/Otak 1.prefab - Importer: PreviewImporter
-Importing 'GUID: cd8793b617b3709429ea8bab0d0a851b - Path: Assets/Prefabs/Otak 1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: cd8793b617b3709429ea8bab0d0a851b' -> (Import Result ID: '31cbd11cdb3b4a479be7be94c6e64ce5') in 1.106 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7aa7d5ac52b1b8aabb45720797743eaf DependenciesID=517e3357b06ed8aa61a81ab9960031aa StaticDependenciesID=05c487c25338bfdf1364b2a5a080a580 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 79
-========================================================================
-Received Import Request.
-  Time of request: 2026-11-17T11:11:26.1248455Z
-  Time since last request: 21.2341671 seconds.
-  importAddress: GUID: cd8793b617b3709429ea8bab0d0a851b - Path: Assets/Prefabs/Otak 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: cd8793b617b3709429ea8bab0d0a851b - Path: Assets/Prefabs/Otak 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: cd8793b617b3709429ea8bab0d0a851b' -> (Import Result ID: '1516ea51a3c548c25e828d61ca4956b3') in 0.124 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d141625dcdac081547cfe242fa346d7c DependenciesID=91f170f1a9ae3979a3ae7c2b7f03e4cd StaticDependenciesID=b1146b65eaa6b054f7b084398e40da1b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 62
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Serialized file "Assets/Plugins/x86/DSVL.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/libARWrapper.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARWrapper.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/pthreadVC2.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARvideo.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86_64/libAR6.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/Android/support-v4-23.3.0.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Refreshing native plugins compatible for Editor in 17.19 ms, found 10 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8267.
-Memory consumption went from 365.2 MB to 362.1 MB.
-Total: 12.154300 ms (FindLiveObjects: 0.938200 ms CreateObjectMapping: 0.412200 ms MarkObjects: 9.680800 ms  DeleteObjects: 0.754400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-EnvironmentDependencyValues requested are different than current active one (requested -> active):
-  graphicsApiMask: 2048 -> 264192
-========================================================================
-Received Import Request.
-  Time of request: 2026-11-17T11:14:15.2724996Z
-  Time since last request: 169.00240020000001 seconds.
-  importAddress: GUID: cd8793b617b3709429ea8bab0d0a851b - Path: Assets/Prefabs/Otak 1.prefab - Importer: PreviewImporter
-Importing 'GUID: cd8793b617b3709429ea8bab0d0a851b - Path: Assets/Prefabs/Otak 1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: cd8793b617b3709429ea8bab0d0a851b' -> (Import Result ID: 'fbd730493be6882af588a5875b13d40d') in 0.364 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7aa7d5ac52b1b8aabb45720797743eaf DependenciesID=14ca4debbaf3e9cb168cb7ac4b0f9b37 StaticDependenciesID=05c487c25338bfdf1364b2a5a080a580 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 78
-========================================================================
-Received Import Request.
-  Time of request: 2026-11-17T11:14:16.0776218Z
-  Time since last request: 0.4110174 seconds.
-  importAddress: GUID: 2d5140facb6515c47879089fe5907499 - Path: Assets/Models/Otak/New folder/Materials/texture_0_6195987693227547908.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 2d5140facb6515c47879089fe5907499 - Path: Assets/Models/Otak/New folder/Materials/texture_0_6195987693227547908.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 2d5140facb6515c47879089fe5907499' -> (Import Result ID: 'f342d22661f512d2f762a1710bdcacda') in 0.073 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8fdcf927e3834efa2705e5f042dbb212 DependenciesID=f4a49e21ef5563cc055bfff9d7a516e7 StaticDependenciesID=347a74c6a400fab674d68c93df799f53 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-11-17T11:14:16.1749645Z
-  Time since last request: 0.0004139 seconds.
-  importAddress: GUID: df9680464be1a8943863ae9600cc0be5 - Path: Assets/Models/Otak/New Material 2.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: df9680464be1a8943863ae9600cc0be5 - Path: Assets/Models/Otak/New Material 2.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: df9680464be1a8943863ae9600cc0be5' -> (Import Result ID: '9fef7a0e5573329ee2dd0f804d8dc533') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55b17f1c3e335e8d8432414d350ea8bf DependenciesID=c76a5c43f73e06b9a4c91d6fe44850d2 StaticDependenciesID=c03bee9c7db7f55ba5032534cede83a9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time of request: 2026-11-17T11:14:16.2006092Z
-  Time since last request: 0.0005109 seconds.
-  importAddress: GUID: 180da1d854a5d0945bf108d644bd6b28 - Path: Assets/Models/Otak/New Material 3.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 180da1d854a5d0945bf108d644bd6b28 - Path: Assets/Models/Otak/New Material 3.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 180da1d854a5d0945bf108d644bd6b28' -> (Import Result ID: '22311ea00d6724e25b4bfeed67feb4ef') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=566df540c700246113a3a99c3ef8fd81 DependenciesID=f7e6f1c79f098610085aa8e2fcd0968c StaticDependenciesID=9173b559c884e2e5f629bc14e7e5430f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time of request: 2026-11-17T11:14:16.2256468Z
-  Time since last request: 0.00054 seconds.
-  importAddress: GUID: 0ff15009998f7ca48bfd70b7190909e9 - Path: Assets/Models/Otak/New folder (9)/Materials/texture_0_6195987693227547908.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 0ff15009998f7ca48bfd70b7190909e9 - Path: Assets/Models/Otak/New folder (9)/Materials/texture_0_6195987693227547908.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 0ff15009998f7ca48bfd70b7190909e9' -> (Import Result ID: 'bb1bc79e907905205e5194ef8d36f9cb') in 0.063 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c015c48b667424b6516c2b1e48e02f25 DependenciesID=98cd16bcf152bb20a5a402d07071293d StaticDependenciesID=04c97d77a8bb752cf25abe61f7302efd 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Serialized file "Assets/Plugins/x86/DSVL.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/libARWrapper.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARWrapper.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/pthreadVC2.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARvideo.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86_64/libAR6.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/Android/support-v4-23.3.0.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Refreshing native plugins compatible for Editor in 19.43 ms, found 10 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8267.
-Memory consumption went from 365.3 MB to 362.3 MB.
-Total: 15.124500 ms (FindLiveObjects: 0.716800 ms CreateObjectMapping: 0.353100 ms MarkObjects: 13.093200 ms  DeleteObjects: 0.599800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-EnvironmentDependencyValues requested are different than current active one (requested -> active):
-  graphicsApiMask: 2048 -> 264192
-========================================================================
-Received Import Request.
-  Time of request: 2026-11-17T11:16:03.4401042Z
-  Time since last request: 107.1250517 seconds.
-  importAddress: GUID: cd8793b617b3709429ea8bab0d0a851b - Path: Assets/Prefabs/Otak 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: cd8793b617b3709429ea8bab0d0a851b - Path: Assets/Prefabs/Otak 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: cd8793b617b3709429ea8bab0d0a851b' -> (Import Result ID: 'b0fe2e78b58bed84d59b9bbeb394dcf4') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cfcc10edbfc9cdf12796259bc0f3ddc5 DependenciesID=81f83cc22be8191baa5d99519159e4ce StaticDependenciesID=bcc087e0d3f79b344914f01af3a9c96e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 62
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Serialized file "Assets/Plugins/x86/DSVL.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/libARWrapper.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARWrapper.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/pthreadVC2.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARvideo.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86_64/libAR6.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/Android/support-v4-23.3.0.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Refreshing native plugins compatible for Editor in 22.33 ms, found 10 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8267.
-Memory consumption went from 365.6 MB to 362.5 MB.
-Total: 15.748200 ms (FindLiveObjects: 0.861400 ms CreateObjectMapping: 0.557200 ms MarkObjects: 13.081300 ms  DeleteObjects: 0.856400 ms)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8156.
+Memory consumption went from 353.4 MB to 350.3 MB.
+Total: 13.272200 ms (FindLiveObjects: 1.266800 ms CreateObjectMapping: 1.137700 ms MarkObjects: 9.800000 ms  DeleteObjects: 0.682500 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 EnvironmentDependencyValues requested are different than current active one (requested -> active):
@@ -600,18 +267,70 @@ EnvironmentDependencyValues requested are different than current active one (req
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
-Serialized file "Assets/Plugins/x86/DSVL.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/libARWrapper.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARWrapper.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/pthreadVC2.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARvideo.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86_64/libAR6.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/Android/support-v4-23.3.0.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Refreshing native plugins compatible for Editor in 18.03 ms, found 10 plugins.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-24T08:23:33Z
+[Licensing::Module] License group:
+  Id: 18966799463373-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-24T08:23:33Z
+[Licensing::Module] License group:
+  Id: 18966799463373-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 13.58 ms, found 6 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.396 seconds
+Domain Reload Profiling: 2820ms
+	BeginReloadAssembly (463ms)
+		DisableScriptedObjects (18ms)
+		CreateAndSetChildDomain (84ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (122ms)
+	LoadAllAssembliesAndSetupDomain (787ms)
+		LoadAssemblies (715ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (10ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1398ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			BeforeProcessingInitializeOnLoad (171ms)
+			ProcessInitializeOnLoadAttributes (378ms)
+			ProcessInitializeOnLoadMethodAttributes (306ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (33ms)
+Refreshing native plugins compatible for Editor in 12.19 ms, found 6 plugins.
 Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8267.
-Memory consumption went from 365.8 MB to 362.8 MB.
-Total: 14.716200 ms (FindLiveObjects: 0.942500 ms CreateObjectMapping: 0.383000 ms MarkObjects: 12.320200 ms  DeleteObjects: 0.718800 ms)
+Unloading 7166 unused Assets / (8.2 MB). Loaded Objects now: 8207.
+Memory consumption went from 365.1 MB to 356.9 MB.
+Total: 13.780900 ms (FindLiveObjects: 1.685300 ms CreateObjectMapping: 1.195900 ms MarkObjects: 7.097200 ms  DeleteObjects: 3.436700 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 EnvironmentDependencyValues requested are different than current active one (requested -> active):
@@ -619,25 +338,17 @@ EnvironmentDependencyValues requested are different than current active one (req
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
-Serialized file "Assets/Plugins/x86/DSVL.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/libARWrapper.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARWrapper.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/pthreadVC2.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86/ARvideo.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/x86_64/libAR6.so.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Serialized file "Assets/Plugins/Android/support-v4-23.3.0.aar.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
-Refreshing native plugins compatible for Editor in 609.16 ms, found 10 plugins.
+Refreshing native plugins compatible for Editor in 29.68 ms, found 6 plugins.
 Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8267.
-Memory consumption went from 365.9 MB to 362.9 MB.
-Total: 20.248100 ms (FindLiveObjects: 1.073800 ms CreateObjectMapping: 0.646500 ms MarkObjects: 17.436600 ms  DeleteObjects: 0.693400 ms)
+Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8207.
+Memory consumption went from 359.2 MB to 356.1 MB.
+Total: 31.451100 ms (FindLiveObjects: 2.538500 ms CreateObjectMapping: 1.234500 ms MarkObjects: 26.325400 ms  DeleteObjects: 0.831900 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 EnvironmentDependencyValues requested are different than current active one (requested -> active):
   graphicsApiMask: 2048 -> 264192
 Editor requested this worker to shutdown with reason: Editor is closing down
 AcceleratorClientConnectionCallback - disconnected - :0
-Curl error 42: Callback aborted
 AssetImportWorker is now disconnected from the server
 Process exiting
 [ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
