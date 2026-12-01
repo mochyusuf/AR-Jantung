@@ -14,6 +14,8 @@ public class MainMenu : MonoBehaviour
 {
     public GameObject[] UI;
 
+    public string download_marker;
+
     [System.Serializable]
     public class _Petunjuk
     {
@@ -209,6 +211,11 @@ public class MainMenu : MonoBehaviour
         {
             UI[i].SetActive(false);
         }
+    }
+
+    public void OpenMarker()
+    {
+        Application.OpenURL(download_marker);
     }
 
     public void MulaiAR()

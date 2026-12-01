@@ -1,25 +1,25 @@
-VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 23904)
-VBCSCompiler prewarm took 56.32 ms
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 29472)
+VBCSCompiler prewarm took 56.30 ms
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mochy" at "2026-11-22T06:10:11.2484227Z"
 Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mochy" at "2026-12-01T06:10:51.415797Z"
 OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 24447 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-11-22T06:10:11Z
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 2712, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.1.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+Date: 2026-12-01T06:10:51Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11472, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              4f3e9594c6c24cfca59aee7166e15af1
-  Correlation Id:          51b95f4a87318888a5663a78cfb7fba7
-  External correlation Id: 964429003210776154
+  Session Id:              70ceab8e25be4e9496773bfb86d1c0ae
+  Correlation Id:          1542251ce289dbd56b3db59d26c9ddd4
+  External correlation Id: 371514800941904025
   Machine Id:              wieF4z9gtSCIuJJfI4uQH+vXB+0=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mochy" (connect: 0.00s, validation: 0.00s, handshake: 0.21s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mochy-notifications" at "2026-11-22T06:10:11.4620655Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mochy-notifications" at "2026-12-01T06:10:51.6242783Z"
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated the access token etEL6z7qSQ...
+[Licensing::Module] Successfully updated the access token deaZXx7krN...
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
@@ -43,7 +43,7 @@ Date: 2026-11-22T06:10:11Z
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
-[Licensing::Module] Licensing Background thread has ended after 0.24s
+[Licensing::Module] Licensing Background thread has ended after 0.22s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe
@@ -57,9 +57,9 @@ production
 -licensingIpc
 LicenseClient-mochy
 -hubSessionId
-5f2cd2b1-da0f-480d-9885-c97a34debfa3
+3b66b9d5-d657-4418-a0e9-b9f4155ded37
 -accessToken
-etEL6z7qSQq365-V550d4VWbp_bNW-TQNY1t5Bl8fKQ011f
+deaZXx7krNXmaWNYE2hMEuKOeuZc_k5iBJWw5Zs3vOI011f
 Successfully changed project path to: D:\Portofolio\AR Jantung
 D:/Portofolio/AR Jantung
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -99,20 +99,18 @@ D:/Portofolio/AR Jantung
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [2176]  Target information:
+Player connection [8236]  Target information:
 
-Player connection [2176]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 2655410089 [EditorId] 2655410089 [Version] 1048832 [Id] WindowsEditor(7,yusuf) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [8236]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 2970023320 [EditorId] 2970023320 [Version] 1048832 [Id] WindowsEditor(7,yusuf) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [2176]  * "[IP] 192.168.56.2 [Port] 55504 [Flags] 2 [Guid] 2655410089 [EditorId] 2655410089 [Version] 1048832 [Id] WindowsEditor(7,yusuf) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [8236]  * "[IP] 192.168.86.160 [Port] 55504 [Flags] 2 [Guid] 2970023320 [EditorId] 2970023320 [Version] 1048832 [Id] WindowsEditor(7,yusuf) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [2176]  * "[IP] 192.168.134.160 [Port] 55504 [Flags] 2 [Guid] 2655410089 [EditorId] 2655410089 [Version] 1048832 [Id] WindowsEditor(7,yusuf) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
-
-Player connection [2176] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [2176] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [8236] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8236] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Package Manager] Connected to IPC stream "Upm-29448" after 0.4 seconds.
+[Package Manager] Connected to IPC stream "Upm-26532" after 0.6 seconds.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
@@ -157,8 +155,8 @@ Unity Data Store running and initialised
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
-Refreshing native plugins compatible for Editor in 2084.34 ms, found 3 plugins.
-Preloading 2 native plugins for Editor in 2.81 ms.
+Refreshing native plugins compatible for Editor in 2068.42 ms, found 3 plugins.
+Preloading 2 native plugins for Editor in 3.11 ms.
 Initialize engine version: 6000.6.0f1 (f7f8ed4d1e24)
 [EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Resources/UnitySubsystems
@@ -175,7 +173,7 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56448
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56532
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
@@ -183,31 +181,32 @@ Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
-Registered in 1.086269 seconds.
+Registered in 0.992763 seconds.
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  6.389 seconds
-Domain Reload Profiling: 12762ms
-	BeginReloadAssembly (560ms)
-		CreateAndSetChildDomain (22ms)
+- Finished resetting the current domain, in  3.985 seconds
+Domain Reload Profiling: 9692ms
+	BeginReloadAssembly (506ms)
+		CreateAndSetChildDomain (25ms)
 	RebuildCommonClasses (11ms)
-	RebuildNativeTypeToScriptingClass (350ms)
-	initialDomainReloadingComplete (1532ms)
-	LoadAllAssembliesAndSetupDomain (3917ms)
-		LoadAssemblies (539ms)
-		TypeCache.Refresh (3454ms)
-			TypeCache.ScanAssembly (2971ms)
-		AnalyzeDomain (1ms)
-	FinalizeReload (6393ms)
+	RebuildNativeTypeToScriptingClass (359ms)
+	initialDomainReloadingComplete (1389ms)
+	LoadAllAssembliesAndSetupDomain (3439ms)
+		LoadAssemblies (480ms)
+		TypeCache.Refresh (3039ms)
+			TypeCache.ScanAssembly (2476ms)
+		AnalyzeDomain (3ms)
+	FinalizeReload (3989ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (4ms)
-			InitializePlatformSupportModulesInManaged (436ms)
-			BeforeProcessingInitializeOnLoad (186ms)
-			ProcessInitializeOnLoadAttributes (433ms)
-			ProcessInitializeOnLoadMethodAttributes (3253ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (327ms)
+			BeforeProcessingInitializeOnLoad (236ms)
+			ProcessInitializeOnLoadAttributes (929ms)
+			ProcessInitializeOnLoadMethodAttributes (1201ms)
+			EditorAssembliesLoaded (3ms)
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
@@ -309,9 +308,20 @@ Application.AssetDatabase Initial Refresh Start
     com.ptc.vuforia.engine@file:D:\Portofolio\AR Jantung\Packages\com.ptc.vuforia.engine (location: D:\Portofolio\AR Jantung\Packages\com.ptc.vuforia.engine)
 [Package Manager] com.unity.analytics is deprecated: This package is deprecated and won't be compatible with future Unity versions. It will only receive critical updates, with no new features or bug fixes. Migrate to Unity Analytics: https://docs.unity.com/en-us/analytics
 [Subsystems] No new subsystems found in resolved package list.
-[Package Manager] Done registering packages in 0.05 seconds
+[Package Manager] Done registering packages in 0.04 seconds
 Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
 Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-24T08:23:33Z
+[Licensing::Module] License group:
+  Id: 18966799463373-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
@@ -325,10 +335,21 @@ Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the
   Expiration: Unlimited
 Starting: C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: D:/Portofolio/AR Jantung
-ExitCode: 0 Duration: 26s
-[1047/1438  1s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-*** Tundra build success (26.32 seconds), 1 items updated, 1438 evaluated
-AssetDatabase: script compilation time: 28.315430s
+ExitCode: 0 Duration: 2m:17s
+[ 916/1438  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (137.82 seconds - 0:02:17), 1 items updated, 1438 evaluated
+AssetDatabase: script compilation time: 139.979412s
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-24T08:23:33Z
+[Licensing::Module] License group:
+  Id: 18966799463373-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
@@ -344,123 +365,101 @@ Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory is not a mono symbol file
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 1396.83 ms, found 6 plugins.
+Refreshing native plugins compatible for Editor in 2213.03 ms, found 6 plugins.
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  2.437 seconds
-Domain Reload Profiling: 13775ms
-	BeginReloadAssembly (548ms)
-		DisableScriptedObjects (85ms)
-		CreateAndSetChildDomain (173ms)
-	RebuildCommonClasses (14ms)
-	RebuildNativeTypeToScriptingClass (24ms)
-	initialDomainReloadingComplete (95ms)
-	LoadAllAssembliesAndSetupDomain (10655ms)
-		LoadAssemblies (9712ms)
-		TypeCache.Refresh (601ms)
-			TypeCache.ScanAssembly (579ms)
-		AnalyzeDomain (144ms)
-			BuildScriptInfoCaches (127ms)
-			ResolveRequiredComponents (13ms)
-	FinalizeReload (2439ms)
+- Finished resetting the current domain, in  3.832 seconds
+Domain Reload Profiling: 18340ms
+	BeginReloadAssembly (999ms)
+		DisableScriptedObjects (167ms)
+		CreateAndSetChildDomain (284ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (56ms)
+	initialDomainReloadingComplete (230ms)
+	LoadAllAssembliesAndSetupDomain (13190ms)
+		LoadAssemblies (11919ms)
+		TypeCache.Refresh (963ms)
+			TypeCache.ScanAssembly (911ms)
+		AnalyzeDomain (254ms)
+			BuildScriptInfoCaches (232ms)
+			ResolveRequiredComponents (19ms)
+	FinalizeReload (3834ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (9ms)
-			InitializePlatformSupportModulesInManaged (19ms)
-			BeforeProcessingInitializeOnLoad (177ms)
-			ProcessInitializeOnLoadAttributes (665ms)
-			ProcessInitializeOnLoadMethodAttributes (523ms)
-			AfterProcessingInitializeOnLoad (12ms)
-			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (42ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (33ms)
+			BeforeProcessingInitializeOnLoad (287ms)
+			ProcessInitializeOnLoadAttributes (1007ms)
+			ProcessInitializeOnLoadMethodAttributes (761ms)
+			AfterProcessingInitializeOnLoad (14ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (59ms)
 Starting new worker id: 0 with log in D:/Portofolio/AR Jantung/Logs/AssetImportWorkerHW0.log
 
-Asset Pipeline Refresh (id=5ea5e70db8e79794587dfd343ee0845b): Total: 97.845 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=6b03abac8e84a1141a0c7e2bdb6f9e30): Total: 223.845 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=55430 ms
-		Asset DB Callback time: managed=216 ms, native=2278 ms
-		Scripting: domain reloads=1, domain reload time=11487 ms, compile time=28319 ms, other=113 ms
-		Project Asset Count: scripts=1901, non-scripts=3407
+		Asset DB Process Time: managed=0 ms, native=63820 ms
+		Asset DB Callback time: managed=345 ms, native=4753 ms
+		Scripting: domain reloads=1, domain reload time=14823 ms, compile time=139983 ms, other=119 ms
+		Project Asset Count: scripts=1903, non-scripts=3408
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 2692.849ms
-	ApplyChangesToAssetFolders: 1.218ms
-	Scan: 27133.393ms
-	Collect global state as custom dependencies: 50.642ms
-	CategorizeScriptCompilationAssets: 5049.834ms
-	ProcessAssetsWithTransientArtifactChanges: 250.362ms
-	CategorizeAssets: 93.616ms
-	CompileScripts: 28318.911ms
-	ImportOutOfDateAssets: 3948.859ms (3862.289ms without children)
-		ReloadNativeAssets: 0.317ms
-		UnloadImportedAssets: 15.156ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.280ms
-		ImportSchedulerStart: 69.815ms
-	PostProcessAllAssets: 216.080ms
-		MonoPostProcessAllAssets: 216.006ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 26.871ms
-			SyncVS.PostprocessSyncProject 19.879ms
-			AssetPostprocessorProxy.OnPostprocessAllAssets 15.026ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.053ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.931ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 2.163ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.686ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.929ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.811ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.428ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.312ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.247ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.234ms
-	UnloadStreamsBegin: 2.937ms
-	PersistCurrentRevisions: 0.195ms
-	GenerateScriptTypeHashes: 3.979ms
-	GenerateScriptTypeSerializationHashes: 6.882ms
-	Untracked: 30046.774ms
+	InvokePackagesCallback: 5301.824ms
+	ApplyChangesToAssetFolders: 1.776ms
+	Scan: 31268.820ms
+	Collect global state as custom dependencies: 47.071ms
+	CategorizeScriptCompilationAssets: 5290.811ms
+	ProcessAssetsWithTransientArtifactChanges: 166.230ms
+	CategorizeAssets: 129.652ms
+	CompileScripts: 139982.965ms
+	ImportOutOfDateAssets: 6166.213ms (6108.619ms without children)
+		ReloadNativeAssets: 0.322ms
+		UnloadImportedAssets: 3.134ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.727ms
+		ImportSchedulerStart: 52.397ms
+	PostProcessAllAssets: 345.414ms
+		MonoPostProcessAllAssets: 345.335ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 42.068ms
+			SyncVS.PostprocessSyncProject 35.785ms
+			AssetPostprocessorProxy.OnPostprocessAllAssets 24.056ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.373ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.305ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.464ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.602ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.958ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.859ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.528ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.347ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.303ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.245ms
+	UnloadStreamsBegin: 2.796ms
+	PersistCurrentRevisions: 0.227ms
+	GenerateScriptTypeHashes: 4.948ms
+	GenerateScriptTypeSerializationHashes: 8.825ms
+	Untracked: 35093.845ms
 
 Application.AssetDatabase Initial Refresh End
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
-Scanning for USB devices : 5.867ms
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Scanning for USB devices : 7.271ms
 Initializing Unity extensions:
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: 2026-12-24T08:23:33Z
-[Licensing::Module] License group:
-  Id: 18966799463373-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-AR Jantung
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
 Worker ready: AssetImportWorkerHW0 0
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: 2026-12-24T08:23:33Z
-[Licensing::Module] License group:
-  Id: 18966799463373-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Unloading 90 Unused Serialized files (Serialized files now loaded: 0)
 LightingSettings: switching bake backend from 2 to 1.
-Loaded scene 'Assets/Scenes/MainMenu.unity'
-	Deserialize:            2033.812 ms
-	Integration:            192.903 ms
-	Integration of assets:  13.184 ms
-	Thread Wait Time:       -1.762 ms
-	Total Operation Time:   2238.137 ms
-Unloading 7181 unused Assets / (8.1 MB). Loaded Objects now: 10870.
-Memory consumption went from 482.9 MB to 474.8 MB.
-Total: 35.771900 ms (FindLiveObjects: 2.108200 ms CreateObjectMapping: 1.427200 ms MarkObjects: 24.532700 ms  DeleteObjects: 6.815000 ms)
+Loaded scene 'Assets/Scenes/Splash.unity'
+	Deserialize:            211.705 ms
+	Integration:            132.793 ms
+	Integration of assets:  3.725 ms
+	Thread Wait Time:       -0.028 ms
+	Total Operation Time:   348.194 ms
+Unloading 7181 unused Assets / (6.3 MB). Loaded Objects now: 8300.
+Memory consumption went from 461.4 MB to 455.1 MB.
+Total: 18.630300 ms (FindLiveObjects: 1.249100 ms CreateObjectMapping: 0.981200 ms MarkObjects: 13.525100 ms  DeleteObjects: 2.260100 ms)
 
 [LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
 [LAYOUT] About to save layout D:\Portofolio\AR Jantung\UserSettings\Layouts\default-6000.dwlt
@@ -469,18 +468,18 @@ Total: 35.771900 ms (FindLiveObjects: 2.108200 ms CreateObjectMapping: 1.427200 
 [MODES] ModeService[default].RaiseModeChanged(default, default)
 <RI> Initializing input.
 Using Windows.Gaming.Input
-[Project] Loading completed in 138.594 seconds
-	Project init time: 				133.014 seconds
+[Project] Loading completed in 261.841 seconds
+	Project init time: 				258.532 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.385 seconds
-		Asset Database init time: 		7.853 seconds
-		Global illumination init time: 	0.014 seconds
-		Assemblies load time: 			13.033 seconds
-		Unity extensions init time: 	0.028 seconds
-		Asset Database refresh time: 	97.847 seconds
-	Scene opening time: 			5.186 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1795327949721,"processId":29448,"projectLoad":138.5939193,"projectInit":133.0140085,"templateInit":0.0,"packageManagerInit":0.3852317,"assetDatabaseInit":7.853012,"globalIlluminationInit":0.0140565,"assembliesLoad":13.0331988,"unityExtensionsInit":0.0281565,"assetDatabaseRefresh":97.8466304,"sceneOpening":5.1860139}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1795327949722,"processId":29448,"editorVersion":"6000.6.0f1 (f7f8ed4d1e24)","branch":"6000.6/respin/6000.6.0f1-fa21a270ab12","buildType":"Release","platform":"Windows"}
+		Package Manager init time: 		0.577 seconds
+		Asset Database init time: 		8.295 seconds
+		Global illumination init time: 	0.019 seconds
+		Assemblies load time: 			9.874 seconds
+		Unity extensions init time: 	0.040 seconds
+		Asset Database refresh time: 	223.847 seconds
+	Scene opening time: 			2.986 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796105713169,"processId":26532,"projectLoad":261.8414061,"projectInit":258.5317904,"templateInit":0.0,"packageManagerInit":0.5773977,"assetDatabaseInit":8.294861,"globalIlluminationInit":0.0186201,"assembliesLoad":9.8737738,"unityExtensionsInit":0.0404623,"assetDatabaseRefresh":223.8467721,"sceneOpening":2.9857724}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796105713170,"processId":26532,"editorVersion":"6000.6.0f1 (f7f8ed4d1e24)","branch":"6000.6/respin/6000.6.0f1-fa21a270ab12","buildType":"Release","platform":"Windows"}
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
@@ -493,73 +492,512 @@ Using Windows.Gaming.Input
   Type: Assigned
   Expiration: Unlimited
 Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+
+Asset Pipeline Refresh (id=d5da9ec524d1158458935e1e4e8b0cee): Total: 0.338 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=250 ms
+		Asset DB Callback time: managed=0 ms, native=87 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1903, non-scripts=3408
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 230.818ms
+	ApplyChangesToAssetFolders: 0.206ms
+	Collect global state as custom dependencies: 0.735ms
+	ProcessAssetsWithTransientArtifactChanges: 0.180ms
+	CategorizeAssets: 63.667ms
+	CompileScripts: 0.058ms
+	ImportOutOfDateAssets: 1.578ms (0.293ms without children)
+		UnloadImportedAssets: 0.183ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.678ms
+		ImportSchedulerStart: 0.384ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.240ms
+	UnloadStreamsBegin: 2.042ms
+	PersistCurrentRevisions: 0.195ms
+	Untracked: 16.652ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-24T08:23:33Z
+[Licensing::Module] License group:
+  Id: 18966799463373-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Asset Pipeline Refresh (id=5102b39ac4cd42a49b944e9c96dd1450): Total: 0.003 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Android Extension - Scanning For ADB Devices 2701 ms
+Asset Pipeline Refresh (id=67180e651d3fb784e8813bbbeb953c66): Total: 0.176 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Created GICache directory at C:/Users/mochy/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.075s, timestamps: [263.962 - 264.037]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Android Extension - Scanning For ADB Devices 304 ms
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "deaZXx7k"... (expires: 2026-12-01T08:10:05Z)
+Attempted to call .Dispose on an already disposed CancellationTokenSource
+TrimDiskCacheJob: Current cache size 61mb
+Android Extension - Scanning For ADB Devices 290 ms
+Android Extension - Scanning For ADB Devices 318 ms
+Asset Pipeline Refresh (id=e25d806c992df4a4dace1d4378a5e7e5): Total: 0.160 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Opening scene 'Assets/Scenes/MainMenu.unity'
+Unloading 74 Unused Serialized files (Serialized files now loaded: 0)
+LightingSettings: switching bake backend from 2 to 1.
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+	Deserialize:            1762.745 ms
+	Integration:            45.556 ms
+	Integration of assets:  5.741 ms
+	Thread Wait Time:       -0.277 ms
+	Total Operation Time:   1813.766 ms
+Unloading 62 unused Assets / (17.0 MB). Loaded Objects now: 12443.
+Memory consumption went from 0.64 GB to 0.62 GB.
+Total: 25.266000 ms (FindLiveObjects: 1.139200 ms CreateObjectMapping: 0.510200 ms MarkObjects: 18.701500 ms  DeleteObjects: 4.545400 ms)
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEditor.AssetDatabase:Refresh ()
-Vuforia.EditorClasses.AlphaShaderCleanupTask:Execute ()
-Vuforia.EditorClasses.VuforiaEditorInitializer/<>c:<RunInitTasks>b__2_0 (Vuforia.EditorClasses.VuforiaLifeCycleTask)
-System.Collections.Generic.List`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>:ForEach (System.Action`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>)
-Vuforia.EditorClasses.VuforiaEditorInitializer:RunInitTasks ()
-Vuforia.EditorClasses.EulaChecker:OnAcceptAgreement (Vuforia.EditorClasses.EulaVersioningUtility,System.Action)
-Vuforia.EditorClasses.EulaChecker:CheckEula (System.Action)
-Vuforia.EditorClasses.VuforiaEditorInitializer:InitializeEditor ()
-Vuforia.EditorClasses.InitializeOnLoadVuforiaTaskRunner:RunOnceOnInitialize ()
-UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+UnityEditor.EditorApplication:ExecuteMenuItemInternal (string,bool)
+UnityEditor.EditorApplication:ExecuteMenuItem (string)
+UnityEditor.ShortcutManagement.MenuItemEntryDiscoveryInfo:<.ctor>b__7_0 (UnityEditor.ShortcutManagement.ShortcutArguments)
+UnityEditor.ShortcutManagement.Trigger:ExecuteShortcut (UnityEditor.ShortcutManagement.ShortcutEntry,UnityEditor.ShortcutManagement.ShortcutStage,object,bool)
+UnityEditor.ShortcutManagement.Trigger:HandleKeyEvent (UnityEngine.Event,UnityEditor.ShortcutManagement.IContextManager)
+UnityEditor.ShortcutManagement.ShortcutController:HandleKeyEvent (UnityEngine.Event)
+UnityEditor.ShortcutManagement.ShortcutIntegration:EventHandler ()
+UnityEditor.EditorApplication:Internal_CallGlobalEventHandler ()
 
 [C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
 
 Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEditor.AssetDatabase:Refresh ()
-Vuforia.EditorClasses.AlphaShaderCleanupTask:Execute ()
-Vuforia.EditorClasses.VuforiaEditorInitializer/<>c:<RunInitTasks>b__2_0 (Vuforia.EditorClasses.VuforiaLifeCycleTask)
-System.Collections.Generic.List`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>:ForEach (System.Action`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>)
-Vuforia.EditorClasses.VuforiaEditorInitializer:RunInitTasks ()
-Vuforia.EditorClasses.EulaChecker:OnAcceptAgreement (Vuforia.EditorClasses.EulaVersioningUtility,System.Action)
-Vuforia.EditorClasses.EulaChecker:CheckEula (System.Action)
-Vuforia.EditorClasses.VuforiaEditorInitializer:InitializeEditor ()
-Vuforia.EditorClasses.InitializeOnLoadVuforiaTaskRunner:RunOnceOnInitialize ()
-UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+UnityEditor.EditorApplication:ExecuteMenuItemInternal (string,bool)
+UnityEditor.EditorApplication:ExecuteMenuItem (string)
+UnityEditor.ShortcutManagement.MenuItemEntryDiscoveryInfo:<.ctor>b__7_0 (UnityEditor.ShortcutManagement.ShortcutArguments)
+UnityEditor.ShortcutManagement.Trigger:ExecuteShortcut (UnityEditor.ShortcutManagement.ShortcutEntry,UnityEditor.ShortcutManagement.ShortcutStage,object,bool)
+UnityEditor.ShortcutManagement.Trigger:HandleKeyEvent (UnityEngine.Event,UnityEditor.ShortcutManagement.IContextManager)
+UnityEditor.ShortcutManagement.ShortcutController:HandleKeyEvent (UnityEngine.Event)
+UnityEditor.ShortcutManagement.ShortcutIntegration:EventHandler ()
+UnityEditor.EditorApplication:Internal_CallGlobalEventHandler ()
 
 [C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
 
-Asset Pipeline Refresh (id=a3b1d199e52b4b4458c7e33716fdff13): Total: 0.147 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=7201dd19dbad9924ba3d6c2c60853f63): Total: 0.240 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Created GICache directory at C:/Users/mochy/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.087s, timestamps: [141.869 - 141.956]
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Client] Successfully resolved entitlement details
-Start Indexing on Editor startup
-[Indexing] Starting Initial Indexing for Assets
-Android Extension - Scanning For ADB Devices 2505 ms
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "etEL6z7q"... (expires: 2026-11-22T08:09:47Z)
-TrimDiskCacheJob: Current cache size 61mb
-Android Extension - Scanning For ADB Devices 281 ms
-Attempted to call .Dispose on an already disposed CancellationTokenSource
-Android Extension - Scanning For ADB Devices 268 ms
-[Licensing::Client] Successfully resolved entitlement details
-Android Extension - Scanning For ADB Devices 249 ms
-[Licensing::Client] Successfully resolved entitlement details
-Asset Pipeline Refresh (id=6cd4770bd8e480a4581720259a41f8e7): Total: 0.143 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=fa325cf3536483f4088d54baff97f9e3): Total: 0.156 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Opening scene 'Assets/Scenes/Splash.unity'
-Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
-LightingSettings: switching bake backend from 2 to 1.
-Loaded scene 'Assets/Scenes/Splash.unity'
-	Deserialize:            36.981 ms
-	Integration:            59.194 ms
-	Integration of assets:  2.705 ms
-	Thread Wait Time:       0.029 ms
-	Total Operation Time:   98.910 ms
-Unloading 125 unused Assets / (44.1 MB). Loaded Objects now: 9886.
-Memory consumption went from 0.64 GB to 0.59 GB.
-Total: 27.161900 ms (FindLiveObjects: 0.902100 ms CreateObjectMapping: 0.372800 ms MarkObjects: 20.107600 ms  DeleteObjects: 5.428400 ms)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad434c7b0176c9da1be6006b4c510fc6') in 0.009 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=f61edb0b3e74cb53062f1b0a4213abf3 StaticDependenciesID=ac1e39fd405066c67a565c0f4d4e9f4b 
+Refreshing native plugins compatible for Editor in 11.43 ms, found 6 plugins.
+Asset Pipeline Refresh (id=52f6f9d8035c67f4c96b7895e66c5c19): Total: 0.169 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.EditorApplication:ExecuteMenuItemInternal (string,bool)
+UnityEditor.EditorApplication:ExecuteMenuItem (string)
+UnityEditor.ShortcutManagement.MenuItemEntryDiscoveryInfo:<.ctor>b__7_0 (UnityEditor.ShortcutManagement.ShortcutArguments)
+UnityEditor.ShortcutManagement.Trigger:ExecuteShortcut (UnityEditor.ShortcutManagement.ShortcutEntry,UnityEditor.ShortcutManagement.ShortcutStage,object,bool)
+UnityEditor.ShortcutManagement.Trigger:HandleKeyEvent (UnityEngine.Event,UnityEditor.ShortcutManagement.IContextManager)
+UnityEditor.ShortcutManagement.ShortcutController:HandleKeyEvent (UnityEngine.Event)
+UnityEditor.ShortcutManagement.ShortcutIntegration:EventHandler ()
+UnityEditor.EditorApplication:Internal_CallGlobalEventHandler ()
 
-Reloading assemblies for play mode.
-Reloading assemblies after forced synchronous recompile.
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.EditorApplication:ExecuteMenuItemInternal (string,bool)
+UnityEditor.EditorApplication:ExecuteMenuItem (string)
+UnityEditor.ShortcutManagement.MenuItemEntryDiscoveryInfo:<.ctor>b__7_0 (UnityEditor.ShortcutManagement.ShortcutArguments)
+UnityEditor.ShortcutManagement.Trigger:ExecuteShortcut (UnityEditor.ShortcutManagement.ShortcutEntry,UnityEditor.ShortcutManagement.ShortcutStage,object,bool)
+UnityEditor.ShortcutManagement.Trigger:HandleKeyEvent (UnityEngine.Event,UnityEditor.ShortcutManagement.IContextManager)
+UnityEditor.ShortcutManagement.ShortcutController:HandleKeyEvent (UnityEngine.Event)
+UnityEditor.ShortcutManagement.ShortcutIntegration:EventHandler ()
+UnityEditor.EditorApplication:Internal_CallGlobalEventHandler ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
+
+Importing 'GUID: f4ed392b80482ed459a92011040a5447 - Path: Assets/Scenes/MainMenu.unity' with importer (DefaultImporter)
+Imported 'GUID: f4ed392b80482ed459a92011040a5447' -> (Import Result ID: '7f1e930f9d7bf8a29b99f8c3780df3a4') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=c9e3473c0827ad231f7d21b9d8c19b86 DependenciesID=68bfb795ee715ec355459aa8f3a6fa6f StaticDependenciesID=0e37fd0aae931adf96f34b3af417ae33 
+Refreshing native plugins compatible for Editor in 12.68 ms, found 6 plugins.
+Asset Pipeline Refresh (id=ed2dc363475f62b4a904e355b0002c3d): Total: 0.074 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Starting new worker id: 1 with log in D:/Portofolio/AR Jantung/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: f4ed392b80482ed459a92011040a5447 - Path: Assets/Scenes/MainMenu.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0cdc8e38b806e60c2c7407bddeae17dc') in 0.2437918 seconds
+Worker ready: AssetImportWorkerHW1 1
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-24T08:23:33Z
+[Licensing::Module] License group:
+  Id: 18966799463373-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-24T08:23:33Z
+[Licensing::Module] License group:
+  Id: 18966799463373-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully resolved entitlement details
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+Asset Pipeline Refresh (id=16927e09a8623e648847226fa37c3f56): Total: 0.153 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Scanning for USB devices : 49.414ms
 Attempted to call .Dispose on an already disposed CancellationTokenSource
+Android Extension - Scanning For ADB Devices 339 ms
+Scanning for USB devices : 5.772ms
+Scanning for USB devices : 6.188ms
+Scanning for USB devices : 6.255ms
+Scanning for USB devices : 6.785ms
+Scanning for USB devices : 11.543ms
+Scanning for USB devices : 6.757ms
+Scanning for USB devices : 6.448ms
+Android Extension - Scanning For ADB Devices 388 ms
+Attempted to call .Dispose on an already disposed CancellationTokenSource
+Android Extension - Scanning For ADB Devices 343 ms
+Android Extension - Scanning For ADB Devices 311 ms
+Attempted to call .Dispose on an already disposed CancellationTokenSource
+Android Extension - Scanning For ADB Devices 327 ms
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:Refresh ()
+Microsoft.Unity.VisualStudio.Editor.VisualStudioIntegration/<>c__DisplayClass7_0:<RunOnceOnUpdate>b__0 () (at ./Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f/Editor/VisualStudioIntegration.cs:71)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[./Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f/Editor/VisualStudioIntegration.cs line 71]
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:Refresh ()
+Microsoft.Unity.VisualStudio.Editor.VisualStudioIntegration/<>c__DisplayClass7_0:<RunOnceOnUpdate>b__0 () (at ./Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f/Editor/VisualStudioIntegration.cs:71)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[./Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f/Editor/VisualStudioIntegration.cs line 71]
+
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 1451.15 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=b3e44dca225c4ea4eb93576e49bd833d): Total: 1.596 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=135 ms
+		Asset DB Callback time: managed=3 ms, native=1456 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1903, non-scripts=3408
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	ApplyChangesToAssetFolders: 0.161ms
+	Scan: 25.765ms
+	Collect global state as custom dependencies: 0.610ms
+	OnSourceAssetsModified: 0.077ms
+	ProcessAssetsWithTransientArtifactChanges: 0.273ms
+	CategorizeAssets: 97.483ms
+	CompileScripts: 0.880ms
+	ImportOutOfDateAssets: 2.149ms (0.327ms without children)
+		ReloadNativeAssets: 0.101ms
+		UnloadImportedAssets: 0.311ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.878ms
+		ImportSchedulerStart: 0.527ms
+	PostProcessAllAssets: 7.802ms
+		XRBuildSystem.XRAssetImported 4.620ms
+		MonoPostProcessAllAssets: 2.970ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 1.023ms
+			SyncVS.PostprocessSyncProject 0.635ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.428ms
+			AssetPostProcessTaskRunner.OnPostprocessAllAssets 0.094ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.091ms
+			AssetChangedListener.OnPostprocessAllAssets 0.066ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.064ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.062ms
+	PostAssetChangesProfiler: 1452.114ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.323ms
+	UnloadStreamsBegin: 0.051ms
+	PersistCurrentRevisions: 0.304ms
+	Untracked: 7.883ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-24T08:23:33Z
+[Licensing::Module] License group:
+  Id: 18966799463373-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Portofolio/AR Jantung
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-24T08:23:33Z
+[Licensing::Module] License group:
+  Id: 18966799463373-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+ExitCode: 0 Duration: 13s
+[ 915/1438  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1430/1438  3s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\MainMenu.cs(610,17): warning CS0219: The variable 'skor_terendah' is assigned but its value is never used
+
+Assets\Scripts\MainMenu.cs(611,17): warning CS0219: The variable 'index' is assigned but its value is never used
+
+Assets\Scripts\MainMenu.cs(138,24): warning UAC1001: Field '_listScore' type 'MainMenu.Score' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+[1431/1438  0s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[1432/1438  1s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll, with 154 defines and 400 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1433/1438  2s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll, with 153 defines and 379 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1434/1438  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1435/1438  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1436/1438  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[1437/1438  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (10.64 seconds), 9 items updated, 1438 evaluated
+Assets\Scripts\MainMenu.cs(610,17): warning CS0219: The variable 'skor_terendah' is assigned but its value is never used
+Assets\Scripts\MainMenu.cs(611,17): warning CS0219: The variable 'index' is assigned but its value is never used
+Assets\Scripts\MainMenu.cs(138,24): warning UAC1001: Field '_listScore' type 'MainMenu.Score' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+Total cache size 253961131
+Total cache size after purge 253961131, took 00:00:01.5232748
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+Refreshing native plugins compatible for Editor in 15.07 ms, found 6 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.900 seconds
+Domain Reload Profiling: 8375ms
+	BeginReloadAssembly (1481ms)
+		DisableScriptedObjects (444ms)
+		CreateAndSetChildDomain (676ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (105ms)
+	LoadAllAssembliesAndSetupDomain (2846ms)
+		LoadAssemblies (2379ms)
+		TypeCache.Refresh (14ms)
+		AnalyzeDomain (337ms)
+			BuildScriptInfoCaches (297ms)
+			ResolveRequiredComponents (38ms)
+	FinalizeReload (3902ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (19ms)
+			BeforeProcessingInitializeOnLoad (371ms)
+			ProcessInitializeOnLoadAttributes (720ms)
+			ProcessInitializeOnLoadMethodAttributes (349ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (1616ms)
+
+Asset Pipeline Refresh (id=499986069446a194ab467ce1cb89f842): Total: 24.550 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=4393 ms
+		Asset DB Callback time: managed=167 ms, native=84 ms
+		Scripting: domain reloads=1, domain reload time=5192 ms, compile time=14712 ms, other=0 ms
+		Project Asset Count: scripts=1903, non-scripts=3408
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 373.943ms
+	ApplyChangesToAssetFolders: 2.172ms
+	Collect global state as custom dependencies: 9.138ms
+	ProcessAssetsWithTransientArtifactChanges: 4.596ms
+	CategorizeAssets: 87.610ms
+	CompileScripts: 14712.204ms
+	ImportOutOfDateAssets: 3932.466ms (3925.280ms without children)
+		CollectScriptTypesHashes: 2.451ms
+		ReloadNativeAssets: 1.285ms
+		UnloadImportedAssets: 4.430ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.951ms
+		ImportSchedulerStart: 0.481ms
+	PostProcessAllAssets: 167.760ms
+		MonoPostProcessAllAssets: 167.755ms
+			AssetPostprocessorProxy.OnPostprocessAllAssets 15.171ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 11.759ms
+			SyncVS.PostprocessSyncProject 4.876ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.629ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.584ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.138ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.081ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.036ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 1.023ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.601ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.428ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.376ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.329ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.219ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.195ms
+			AssetPostProcessTaskRunner.OnPostprocessAllAssets 0.094ms
+			AssetChangedListener.OnPostprocessAllAssets 0.066ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.064ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.062ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.206ms
+	PersistCurrentRevisions: 0.237ms
+	GenerateScriptTypeHashes: 5.253ms
+	GenerateScriptTypeSerializationHashes: 9.230ms
+	Untracked: 5240.809ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=06138ffee51c2b6449407b049b1b852b): Total: 0.003 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=191d57b8ecd61ea43b1985b8516d4ede): Total: 0.152 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:Refresh ()
+Microsoft.Unity.VisualStudio.Editor.VisualStudioIntegration/<>c__DisplayClass7_0:<RunOnceOnUpdate>b__0 () (at ./Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f/Editor/VisualStudioIntegration.cs:71)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[./Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f/Editor/VisualStudioIntegration.cs line 71]
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:Refresh ()
+Microsoft.Unity.VisualStudio.Editor.VisualStudioIntegration/<>c__DisplayClass7_0:<RunOnceOnUpdate>b__0 () (at ./Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f/Editor/VisualStudioIntegration.cs:71)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[./Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f/Editor/VisualStudioIntegration.cs line 71]
+
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 38.51 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=dbed462c39b0983499cdfa8d1ec43195): Total: 0.363 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=157 ms
+		Asset DB Callback time: managed=147 ms, native=55 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1903, non-scripts=3408
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	ApplyChangesToAssetFolders: 0.292ms
+	Scan: 56.194ms
+	Collect global state as custom dependencies: 0.834ms
+	OnSourceAssetsModified: 1.622ms
+	ProcessAssetsWithTransientArtifactChanges: 0.341ms
+	CategorizeAssets: 81.918ms
+	CompileScripts: 1.361ms
+	ImportOutOfDateAssets: 4.166ms (0.543ms without children)
+		ReloadNativeAssets: 0.183ms
+		UnloadImportedAssets: 0.607ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.917ms
+		ImportSchedulerStart: 0.908ms
+	PostProcessAllAssets: 157.335ms
+		XRBuildSystem.XRAssetImported 10.035ms
+		PostProcessCallbackCreateDeferredMaterials 0.064ms
+		MonoPostProcessAllAssets: 146.073ms
+			AssetPostprocessor.OnPostprocessAllAssets 32.763ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 24.918ms
+			AssetPostProcessTaskRunner.OnPostprocessAllAssets 15.395ms
+			AssetChangedListener.OnPostprocessAllAssets 14.648ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 7.839ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 6.722ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.128ms
+			SyncVS.PostprocessSyncProject 3.201ms
+			MaterialPostprocessor.OnPostprocessAllAssets 2.862ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 2.738ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 2.590ms
+			AssetPostprocessorProxy.OnPostprocessAllAssets 2.032ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.850ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.551ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.454ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 1.259ms
+			PostProcessor.OnPostprocessAllAssets 1.119ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 1.068ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.041ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 1.030ms
+			TargetDataPostprocessor.OnPostprocessAllAssets 0.877ms
+			AssetEvents.OnPostprocessAllAssets 0.864ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.688ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.509ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.498ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.469ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.452ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.441ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.331ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.255ms
+			AssetProcessor.OnPostprocessAllAssets 0.243ms
+	PostAssetChangesProfiler: 44.724ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.511ms
+	UnloadStreamsBegin: 0.092ms
+	PersistCurrentRevisions: 0.505ms
+	Untracked: 12.652ms
+
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Portofolio/AR Jantung
+ExitCode: 0 Duration: 7s816ms
+[1022/1438  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1430/1438  0s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\MainMenu.cs(610,17): warning CS0219: The variable 'skor_terendah' is assigned but its value is never used
+
+Assets\Scripts\MainMenu.cs(611,17): warning CS0219: The variable 'index' is assigned but its value is never used
+
+Assets\Scripts\MainMenu.cs(138,24): warning UAC1001: Field '_listScore' type 'MainMenu.Score' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+[1431/1438  0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll, with 153 defines and 379 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1432/1438  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1433/1438  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[1434/1438  0s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[1435/1438  0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll, with 154 defines and 400 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1436/1438  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1437/1438  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (7.64 seconds), 9 items updated, 1438 evaluated
+Assets\Scripts\MainMenu.cs(610,17): warning CS0219: The variable 'skor_terendah' is assigned but its value is never used
+Assets\Scripts\MainMenu.cs(611,17): warning CS0219: The variable 'index' is assigned but its value is never used
+Assets\Scripts\MainMenu.cs(138,24): warning UAC1001: Field '_listScore' type 'MainMenu.Score' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+Reloading assemblies after forced synchronous recompile.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
@@ -583,211 +1021,185 @@ Attempted to call .Dispose on an already disposed CancellationTokenSource
   Type: Assigned
   Expiration: Unlimited
 Begin MonoManager ReloadAssembly
+Total cache size 253961131
+Total cache size after purge 253961131, took 00:00:01.3378345
 Symbol file LoadedFromMemory is not a mono symbol file
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
 Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
-Refreshing native plugins compatible for Editor in 13.20 ms, found 6 plugins.
+Refreshing native plugins compatible for Editor in 38.38 ms, found 6 plugins.
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
-ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  3.254 seconds
-Domain Reload Profiling: 4557ms
-	BeginReloadAssembly (787ms)
-		DisableScriptedObjects (223ms)
-		CreateAndSetChildDomain (314ms)
-	RebuildCommonClasses (14ms)
-	RebuildNativeTypeToScriptingClass (24ms)
-	initialDomainReloadingComplete (101ms)
-	LoadAllAssembliesAndSetupDomain (375ms)
-		LoadAssemblies (213ms)
-		TypeCache.Refresh (10ms)
-		AnalyzeDomain (39ms)
-			ResolveRequiredComponents (35ms)
-	FinalizeReload (3255ms)
+- Finished resetting the current domain, in  8.204 seconds
+Domain Reload Profiling: 12339ms
+	BeginReloadAssembly (2118ms)
+		DisableScriptedObjects (544ms)
+		CreateAndSetChildDomain (743ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (58ms)
+	initialDomainReloadingComplete (252ms)
+	LoadAllAssembliesAndSetupDomain (1669ms)
+		LoadAssemblies (628ms)
+		TypeCache.Refresh (37ms)
+		AnalyzeDomain (788ms)
+			BuildScriptInfoCaches (705ms)
+			ResolveRequiredComponents (78ms)
+	FinalizeReload (8207ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			InitializePlatformSupportModulesInManaged (18ms)
-			BeforeProcessingInitializeOnLoad (174ms)
-			ProcessInitializeOnLoadAttributes (588ms)
-			ProcessInitializeOnLoadMethodAttributes (374ms)
-			AfterProcessingInitializeOnLoad (11ms)
-			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (1377ms)
-No restricted APIs configured; Validation skipped.
-Checking 21 assemblies for restricted APIs found 0 usage(s) in 4 ms
-Refreshing native plugins compatible for Editor in 12.99 ms, found 6 plugins.
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (35ms)
+			BeforeProcessingInitializeOnLoad (684ms)
+			ProcessInitializeOnLoadAttributes (1121ms)
+			ProcessInitializeOnLoadMethodAttributes (688ms)
+			AfterProcessingInitializeOnLoad (25ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (2877ms)
 
-Asset Pipeline Refresh (id=50f4dc8ccd14c994298a2c46394be1f4): Total: 8.014 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+Asset Pipeline Refresh (id=13a8344f75b520b4a8fd577238357bb0): Total: 23.400 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=4064 ms
-		Asset DB Callback time: managed=1930 ms, native=600 ms
-		Scripting: domain reloads=1, domain reload time=1415 ms, compile time=3 ms, other=0 ms
-		Project Asset Count: scripts=1901, non-scripts=3407
+		Asset DB Process Time: managed=0 ms, native=9228 ms
+		Asset DB Callback time: managed=457 ms, native=131 ms
+		Scripting: domain reloads=1, domain reload time=4407 ms, compile time=9176 ms, other=0 ms
+		Project Asset Count: scripts=1903, non-scripts=3408
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 377.181ms
-	ApplyChangesToAssetFolders: 16.396ms
-	Collect global state as custom dependencies: 4.195ms
-	ProcessAssetsWithTransientArtifactChanges: 276.544ms
-	CategorizeAssets: 84.977ms
-	CompileScripts: 2.684ms
-	ImportOutOfDateAssets: 3301.002ms (3292.838ms without children)
-		CollectScriptTypesHashes: 1.946ms
-		ReloadNativeAssets: 1.367ms
-		UnloadImportedAssets: 4.957ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.361ms
-		ImportSchedulerStart: 0.429ms
-	PostProcessAllAssets: 2423.781ms
-		AssemblyValidation.PostprocessAllAssets 57.441ms
-		PostProcessCallbackCreateDeferredMaterials 24.309ms
-		PostprocessAssetsUpdateCachedIcon 20.441ms
-		ShaderAssetModifiedCallback 11.718ms
-		ComputeShaderImportPostprocess 11.681ms
-		RaytracingShaderImportPostprocess 11.662ms
-		SpeedTreeImporter.PostprocessAllAssets 9.648ms
-		LocalizationDatabase.AssetDatabasePostprocessCallback 4.088ms
-		BlockShaderImporter.PostprocessAllAssets 3.790ms
-		XRBuildSystem.XRAssetImported 3.091ms
-		VCAutoAddAssetPostprocess 0.789ms
-		MonoPostProcessAllAssets: 1927.157ms
-			SyncVS.PostprocessSyncProject 542.269ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 262.631ms
-			AssetPostprocessorProxy.OnPostprocessAllAssets 106.652ms
-			PostProcessor.OnPostprocessAllAssets 66.707ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 59.236ms
-			MaterialPostprocessor.OnPostprocessAllAssets 57.910ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 52.990ms
-			AssetPostProcessTaskRunner.OnPostprocessAllAssets 49.698ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 40.499ms
-			AssetPostprocessor.OnPostprocessAllAssets 37.760ms
-			SpriteSlicePostprocessor.OnPostprocessAllAssets 34.466ms
-			AssetChangedListener.OnPostprocessAllAssets 21.519ms
-			BuilderAssetPostprocessor.OnPostprocessAllAssets 17.701ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 12.754ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 7.882ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 5.659ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 3.687ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 3.602ms
-			TargetDataPostprocessor.OnPostprocessAllAssets 3.363ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.859ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.091ms
-			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.933ms
-			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.880ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.815ms
-			AssetProcessor.OnPostprocessAllAssets 0.624ms
-			AudioMixerPostprocessor.OnPostprocessAllAssets 0.618ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.595ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.549ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.526ms
-			SpeedTreePostProcessor.OnPostprocessAllAssets 0.495ms
-			ThemePostprocessor.OnPostprocessAllAssets 0.486ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.410ms
-			AssetEvents.OnPostprocessAllAssets 0.386ms
-			ConfigAssetsTracker.OnPostprocessAllAssets 0.320ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.316ms
-			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.303ms
-			AssetReloadNotifier.OnPostprocessAllAssets 0.275ms
-			SamplePostprocessor.OnPostprocessAllAssets 0.238ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.209ms
-			AudioContainerPostProcessor.OnPostprocessAllAssets 0.172ms
-	PostAssetChangesProfiler: 30.724ms
-	GatherAllCurrentPrimaryImportResultRevisions: 1.240ms
-	UnloadStreamsBegin: 1.968ms
-	PersistCurrentRevisions: 0.191ms
-	GenerateScriptTypeHashes: 5.126ms
-	GenerateScriptTypeSerializationHashes: 9.068ms
-	Untracked: 1457.581ms
-
-Scanning for USB devices : 6.466ms
-Scanning for USB devices : 7.225ms
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            2.672 ms
-	Integration:            787.996 ms
-	Integration of assets:  0.005 ms
-	Thread Wait Time:       0.057 ms
-	Total Operation Time:   790.729 ms
-Vuforia Initialized
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-Vuforia.Internal.Utility.UnityLogger:LogInfo (string)
-Vuforia.Internal.Utility.Log:Info (string)
-Vuforia.Internal.Core.Engine:InitOnCameraReady ()
-Vuforia.WebCam:HandleFirstWebCamFrame ()
-Vuforia.WebCam:<Init>b__34_0 (bool)
-Vuforia.Internal.Utility.VuforiaCoroutineUtility/<RunCoroutineWithTimeout>d__1:MoveNext ()
-UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+	InvokePackagesCallback: 676.484ms
+	ApplyChangesToAssetFolders: 0.820ms
+	Collect global state as custom dependencies: 8.808ms
+	ProcessAssetsWithTransientArtifactChanges: 8.810ms
+	CategorizeAssets: 221.283ms
+	CompileScripts: 9175.707ms
+	ImportOutOfDateAssets: 8267.154ms (8261.157ms without children)
+		CollectScriptTypesHashes: 3.680ms
+		ReloadNativeAssets: 2.189ms
+		UnloadImportedAssets: 0.324ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.397ms
+		ImportSchedulerStart: 1.038ms
+	PostProcessAllAssets: 457.458ms
+		MonoPostProcessAllAssets: 457.127ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 52.489ms
+			AssetPostprocessorProxy.OnPostprocessAllAssets 39.060ms
+			SyncVS.PostprocessSyncProject 33.705ms
+			AssetPostprocessor.OnPostprocessAllAssets 32.763ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 24.918ms
+			AssetPostProcessTaskRunner.OnPostprocessAllAssets 15.395ms
+			AssetChangedListener.OnPostprocessAllAssets 14.648ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 7.839ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 6.737ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 6.722ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 5.014ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.128ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 3.191ms
+			MaterialPostprocessor.OnPostprocessAllAssets 2.862ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 2.738ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 2.590ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 2.101ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 2.098ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.850ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.551ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.454ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.319ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 1.259ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 1.243ms
+			PostProcessor.OnPostprocessAllAssets 1.119ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 1.068ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.041ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 1.030ms
+			TargetDataPostprocessor.OnPostprocessAllAssets 0.877ms
+			AssetEvents.OnPostprocessAllAssets 0.864ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.707ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.688ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.629ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.562ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.509ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.498ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.469ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.452ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.441ms
+			AssetProcessor.OnPostprocessAllAssets 0.243ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.373ms
+	UnloadStreamsBegin: 0.121ms
+	PersistCurrentRevisions: 0.734ms
+	GenerateScriptTypeHashes: 8.549ms
+	GenerateScriptTypeSerializationHashes: 15.608ms
+	Untracked: 4544.085ms
 
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
-Android Extension - Scanning For ADB Devices 365 ms
-Android Extension - Scanning For ADB Devices 297 ms
-Attempted to call .Dispose on an already disposed CancellationTokenSource
-The referenced script (Unknown) on this Behaviour is missing!
-LightingSettings: switching bake backend from 2 to 1.
-Android Extension - Scanning For ADB Devices 267 ms
-Unloading 72 Unused Serialized files (Serialized files now loaded: 0)
-UnloadTime: 1.542200 ms
-Loaded scene 'Assets/Scenes/MainMenu.unity'
-	Deserialize:            424.565 ms
-	Integration:            45.638 ms
-	Integration of assets:  1.402 ms
-	Thread Wait Time:       8.482 ms
-	Total Operation Time:   480.087 ms
-Unloading 6309 unused Assets / (3.0 MB). Loaded Objects now: 12629.
-Memory consumption went from 0.72 GB to 0.72 GB.
-Total: 34.331600 ms (FindLiveObjects: 2.433000 ms CreateObjectMapping: 2.134500 ms MarkObjects: 26.626300 ms  DeleteObjects: 2.705700 ms)
-
-Android Extension - Scanning For ADB Devices 344 ms
-Asset Pipeline Refresh (id=2e7ffd3d782304c4fb7b8fea9b4bb9a8): Total: 0.051 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=aebe184b8921b1c42934c72f8f163ecb): Total: 0.004 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=1c5d90efb932f734483d942454cf51a8): Total: 0.004 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=1191019028d3bb84193f4a4377821c81): Total: 0.007 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=a604d4102881e554db5b992d37db0292): Total: 0.004 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=9806a7b1aad9b2e4d873a1e93dee0f2a): Total: 0.004 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=99b17cd7715b23048b8fb8a334e2bf63): Total: 0.004 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Vuforia Deinitialized
+Asset Pipeline Refresh (id=3fb5360702aabfc48b062a80916ec8ed): Total: 0.009 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=8d8554c63d678b54e86c6247de96d60a): Total: 0.142 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=86ff46b2bae96e6428b667dffe636051): Total: 0.154 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Curl error 42: Callback aborted
+Asset Pipeline Refresh (id=496fa3ffe0300d647ae25e1c2a392f2d): Total: 0.145 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-Vuforia.Internal.Utility.UnityLogger:LogInfo (string)
-Vuforia.Internal.Utility.Log:Info (string)
-Vuforia.Internal.Core.Engine:Deinit ()
-Vuforia.Internal.Core.Engine:ApplicationQuit ()
-System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
-System.Reflection.MethodBase:Invoke (object,object[])
-System.Delegate:DynamicInvokeImpl (object[])
-System.MulticastDelegate:DynamicInvokeImpl (object[])
-System.Delegate:DynamicInvoke (object[])
-Vuforia.Utility.ExtensionMethods.DelegateHelper:InvokeDelegate (System.Delegate,object[])
-Vuforia.Utility.ExtensionMethods.DelegateHelper:InvokeWithExceptionHandling (System.Action)
-Vuforia.Internal.Core.UnityLifeCycleListener:OnDestroy ()
+UnityEditor.EditorApplication:ExecuteMenuItemInternal (string,bool)
+UnityEditor.EditorApplication:ExecuteMenuItem (string)
+UnityEditor.ShortcutManagement.MenuItemEntryDiscoveryInfo:<.ctor>b__7_0 (UnityEditor.ShortcutManagement.ShortcutArguments)
+UnityEditor.ShortcutManagement.Trigger:ExecuteShortcut (UnityEditor.ShortcutManagement.ShortcutEntry,UnityEditor.ShortcutManagement.ShortcutStage,object,bool)
+UnityEditor.ShortcutManagement.Trigger:HandleKeyEvent (UnityEngine.Event,UnityEditor.ShortcutManagement.IContextManager)
+UnityEditor.ShortcutManagement.ShortcutController:HandleKeyEvent (UnityEngine.Event)
+UnityEditor.ShortcutManagement.ShortcutIntegration:EventHandler ()
+UnityEditor.EditorApplication:Internal_CallGlobalEventHandler ()
 
-Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
-LightingSettings: switching bake backend from 2 to 1.
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            3.013 ms
-	Integration:            25.136 ms
-	Integration of assets:  0.199 ms
-	Thread Wait Time:       0.061 ms
-	Total Operation Time:   28.409 ms
-Unloading 113 unused Assets / (292.5 KB). Loaded Objects now: 9891.
-Memory consumption went from 0.72 GB to 0.72 GB.
-Total: 25.092000 ms (FindLiveObjects: 1.477000 ms CreateObjectMapping: 0.682200 ms MarkObjects: 22.018700 ms  DeleteObjects: 0.532400 ms)
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
 
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.EditorApplication:ExecuteMenuItemInternal (string,bool)
+UnityEditor.EditorApplication:ExecuteMenuItem (string)
+UnityEditor.ShortcutManagement.MenuItemEntryDiscoveryInfo:<.ctor>b__7_0 (UnityEditor.ShortcutManagement.ShortcutArguments)
+UnityEditor.ShortcutManagement.Trigger:ExecuteShortcut (UnityEditor.ShortcutManagement.ShortcutEntry,UnityEditor.ShortcutManagement.ShortcutStage,object,bool)
+UnityEditor.ShortcutManagement.Trigger:HandleKeyEvent (UnityEngine.Event,UnityEditor.ShortcutManagement.IContextManager)
+UnityEditor.ShortcutManagement.ShortcutController:HandleKeyEvent (UnityEngine.Event)
+UnityEditor.ShortcutManagement.ShortcutIntegration:EventHandler ()
+UnityEditor.EditorApplication:Internal_CallGlobalEventHandler ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
+
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad434c7b0176c9da1be6006b4c510fc6') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=f61edb0b3e74cb53062f1b0a4213abf3 StaticDependenciesID=ac1e39fd405066c67a565c0f4d4e9f4b 
+Refreshing native plugins compatible for Editor in 12.01 ms, found 6 plugins.
+Asset Pipeline Refresh (id=c983fc15e4ad6ba4ebdd215044563bf5): Total: 0.179 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.EditorApplication:ExecuteMenuItemInternal (string,bool)
+UnityEditor.EditorApplication:ExecuteMenuItem (string)
+UnityEditor.ShortcutManagement.MenuItemEntryDiscoveryInfo:<.ctor>b__7_0 (UnityEditor.ShortcutManagement.ShortcutArguments)
+UnityEditor.ShortcutManagement.Trigger:ExecuteShortcut (UnityEditor.ShortcutManagement.ShortcutEntry,UnityEditor.ShortcutManagement.ShortcutStage,object,bool)
+UnityEditor.ShortcutManagement.Trigger:HandleKeyEvent (UnityEngine.Event,UnityEditor.ShortcutManagement.IContextManager)
+UnityEditor.ShortcutManagement.ShortcutController:HandleKeyEvent (UnityEngine.Event)
+UnityEditor.ShortcutManagement.ShortcutIntegration:EventHandler ()
+UnityEditor.EditorApplication:Internal_CallGlobalEventHandler ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.EditorApplication:ExecuteMenuItemInternal (string,bool)
+UnityEditor.EditorApplication:ExecuteMenuItem (string)
+UnityEditor.ShortcutManagement.MenuItemEntryDiscoveryInfo:<.ctor>b__7_0 (UnityEditor.ShortcutManagement.ShortcutArguments)
+UnityEditor.ShortcutManagement.Trigger:ExecuteShortcut (UnityEditor.ShortcutManagement.ShortcutEntry,UnityEditor.ShortcutManagement.ShortcutStage,object,bool)
+UnityEditor.ShortcutManagement.Trigger:HandleKeyEvent (UnityEngine.Event,UnityEditor.ShortcutManagement.IContextManager)
+UnityEditor.ShortcutManagement.ShortcutController:HandleKeyEvent (UnityEngine.Event)
+UnityEditor.ShortcutManagement.ShortcutIntegration:EventHandler ()
+UnityEditor.EditorApplication:Internal_CallGlobalEventHandler ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
+
+Importing 'GUID: f4ed392b80482ed459a92011040a5447 - Path: Assets/Scenes/MainMenu.unity' with importer (DefaultImporter)
+Imported 'GUID: f4ed392b80482ed459a92011040a5447' -> (Import Result ID: '6cb7ee7ecc494ac9c7043caeea76f893') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c9e3473c0827ad231f7d21b9d8c19b86 DependenciesID=ec62dfa7c0fa9b131c067e475c4e2f7e StaticDependenciesID=a7d8d5d337a4920d6adea164f9773ba3 
+Refreshing native plugins compatible for Editor in 17.00 ms, found 6 plugins.
+Asset Pipeline Refresh (id=67c7b0017e46ea54eb4b52358e34b406): Total: 0.158 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
@@ -799,77 +1211,550 @@ Total: 25.092000 ms (FindLiveObjects: 1.477000 ms CreateObjectMapping: 0.682200 
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: 2026-12-24T08:23:33Z
-[Licensing::Module] License group:
-  Id: 18966799463373-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Asset Pipeline Refresh (id=1106de4a85f6b83419708bb4c570fe50): Total: 0.157 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-MonoPathRemapper: Attempts to remap: 47670; Successful remaps: 25574
-Serialized file version minimum: 17, current 23
-[LAYOUT] About to save layout D:\Portofolio\AR Jantung\UserSettings\Layouts\default-6000.dwlt
-[LAYOUT] About to save layout C:/Users/mochy/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
-Killing ADB server in 0.0757415 seconds.
 Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
 Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
-Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad434c7b0176c9da1be6006b4c510fc6') in 0.013 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=f61edb0b3e74cb53062f1b0a4213abf3 StaticDependenciesID=ac1e39fd405066c67a565c0f4d4e9f4b 
-Refreshing native plugins compatible for Editor in 21.53 ms, found 6 plugins.
-Asset Pipeline Refresh (id=74a88552dccad5f4d91ebff3373966dc): Total: 0.114 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Input System module state changed to: ShutdownInProgress.
-Input Polling Thread exited.
-Input System module state changed to: Shutdown.
-[Physics::Module] Cleanup current backend.
-[Physics::Module] Id: 0xf2b8ea05
-[Licensing::IpcConnector] LicenseClient-mochy-notifications channel disconnected successfully.
-[Licensing::IpcConnector] LicenseClient-mochy channel disconnected successfully.
-Lingering sessions upon destruction of worker manager
-Unity Data Store service was successfully shut down
-UDS shutting down local client system
-Shut down UDS service system complete
+Asset Pipeline Refresh (id=af150b8498997a741a8c00d9dba12aad): Total: 0.146 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.EditorApplication:ExecuteMenuItemInternal (string,bool)
+UnityEditor.EditorApplication:ExecuteMenuItem (string)
+UnityEditor.ShortcutManagement.MenuItemEntryDiscoveryInfo:<.ctor>b__7_0 (UnityEditor.ShortcutManagement.ShortcutArguments)
+UnityEditor.ShortcutManagement.Trigger:ExecuteShortcut (UnityEditor.ShortcutManagement.ShortcutEntry,UnityEditor.ShortcutManagement.ShortcutStage,object,bool)
+UnityEditor.ShortcutManagement.Trigger:HandleKeyEvent (UnityEngine.Event,UnityEditor.ShortcutManagement.IContextManager)
+UnityEditor.ShortcutManagement.ShortcutController:HandleKeyEvent (UnityEngine.Event)
+UnityEditor.ShortcutManagement.ShortcutIntegration:EventHandler ()
+UnityEditor.EditorApplication:Internal_CallGlobalEventHandler ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.EditorApplication:ExecuteMenuItemInternal (string,bool)
+UnityEditor.EditorApplication:ExecuteMenuItem (string)
+UnityEditor.ShortcutManagement.MenuItemEntryDiscoveryInfo:<.ctor>b__7_0 (UnityEditor.ShortcutManagement.ShortcutArguments)
+UnityEditor.ShortcutManagement.Trigger:ExecuteShortcut (UnityEditor.ShortcutManagement.ShortcutEntry,UnityEditor.ShortcutManagement.ShortcutStage,object,bool)
+UnityEditor.ShortcutManagement.Trigger:HandleKeyEvent (UnityEngine.Event,UnityEditor.ShortcutManagement.IContextManager)
+UnityEditor.ShortcutManagement.ShortcutController:HandleKeyEvent (UnityEngine.Event)
+UnityEditor.ShortcutManagement.ShortcutIntegration:EventHandler ()
+UnityEditor.EditorApplication:Internal_CallGlobalEventHandler ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
+
 AcceleratorClientConnectionCallback - disconnected - :0
-Cleanup mono
-CodeReloadManager destroyed
-abort_threads: Failed aborting id: 0000000000003478, mono_thread_manage will ignore it
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: 'a5c7b19552462850dfec859ea28e9bbe') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=054c890a8f4b6dddbea933bc5e4b7df4 DependenciesID=f822551e43860d121662b6ace9e01c71 StaticDependenciesID=873016b3532b8ddead9adf14cc5577e0 
+Refreshing native plugins compatible for Editor in 15.88 ms, found 6 plugins.
+Asset Pipeline Refresh (id=00e7f4b2de9c5514c9883350778ce5bb): Total: 0.167 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:SaveAssetIfDirty (UnityEngine.GUID)
+UnityEditor.AssetDatabase:SaveAssetIfDirty (UnityEngine.Object)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:GetSupportedShaderFeaturesFromAssets (System.Collections.Generic.List`1<UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset>&,System.Collections.Generic.List`1<UnityEditor.Rendering.Universal.ShaderFeatures>&,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:601)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:HandleEnabledShaderStripping () (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:539)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:GatherShaderFeatures () (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:311)
+UnityEditor.Rendering.Universal.UpdateShaderPrefilteringDataBeforeBuild:.ctor () (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:118)
+System.Reflection.RuntimeConstructorInfo:InternalInvoke (object,object[],bool)
+System.RuntimeType:CreateInstanceMono (bool,bool)
+System.RuntimeType:CreateInstanceSlow (bool,bool,bool,bool)
+System.RuntimeType:CreateInstanceDefaultCtor (bool,bool,bool,bool,System.Threading.StackCrawlMark&)
+System.Activator:CreateInstance (System.Type,bool,bool)
+System.Activator:CreateInstance (System.Type,bool)
+System.Activator:CreateInstance (System.Type)
+UnityEditor.Build.BuildPipelineInterfaces:AddToListIfTypeImplementsInterface<UnityEditor.Build.IPreprocessShaders> (System.Type,object&,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessShaders>&)
+UnityEditor.Build.BuildPipelineInterfaces:InitializeBuildCallbacks (UnityEditor.Build.BuildPipelineInterfaces/BuildCallbacks)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
 
-abort_threads: Failed aborting id: 00000000000063D4, mono_thread_manage will ignore it
+[./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs line 539]
 
-abort_threads: Failed aborting id: 0000000000003478, mono_thread_manage will ignore it
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:SaveAssetIfDirty (UnityEngine.GUID)
+UnityEditor.AssetDatabase:SaveAssetIfDirty (UnityEngine.Object)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:GetSupportedShaderFeaturesFromAssets (System.Collections.Generic.List`1<UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset>&,System.Collections.Generic.List`1<UnityEditor.Rendering.Universal.ShaderFeatures>&,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:601)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:HandleEnabledShaderStripping () (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:539)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:GatherShaderFeatures () (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:311)
+UnityEditor.Rendering.Universal.UpdateShaderPrefilteringDataBeforeBuild:.ctor () (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:118)
+System.Reflection.RuntimeConstructorInfo:InternalInvoke (object,object[],bool)
+System.RuntimeType:CreateInstanceMono (bool,bool)
+System.RuntimeType:CreateInstanceSlow (bool,bool,bool,bool)
+System.RuntimeType:CreateInstanceDefaultCtor (bool,bool,bool,bool,System.Threading.StackCrawlMark&)
+System.Activator:CreateInstance (System.Type,bool,bool)
+System.Activator:CreateInstance (System.Type,bool)
+System.Activator:CreateInstance (System.Type)
+UnityEditor.Build.BuildPipelineInterfaces:AddToListIfTypeImplementsInterface<UnityEditor.Build.IPreprocessShaders> (System.Type,object&,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessShaders>&)
+UnityEditor.Build.BuildPipelineInterfaces:InitializeBuildCallbacks (UnityEditor.Build.BuildPipelineInterfaces/BuildCallbacks)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
 
-abort_threads: Failed aborting id: 00000000000063D4, mono_thread_manage will ignore it
+[./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs line 539]
 
-debugger-agent: Unable to listen on 3576
-Checking for leaked weakptr:
-  Found no leaked weakptrs.
-[Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795328403463,"processId":29448,"allocatedMemory":16930123,"memoryLabels":[{"Default":206674},{"Permanent":15516},{"NewDelete":71213},{"Thread":4197984},{"Manager":820325},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":854300},{"Material":24},{"GfxDevice":55968},{"Animation":952},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":36768},{"Input":45280},{"JobScheduler":256},{"TextLib":44914},{"Mono":48},{"MonoCode":128},{"ScriptingNativeRuntime":1329800},{"BaseObject":49296},{"Resource":1208},{"Renderer":2376},{"Transform":4685},{"File":78649},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":733208},{"StaticString":3808},{"Utility":2674450},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":18701},{"ScriptManager":18960},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7440},{"WebRequest":9406},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":1080},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":267},{"EditorUtility":147624},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4967602},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36921},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12805},{"AssetReference":32},{"IPCStream":32}]}
-AR: INFO: 2026-11-22 13:14:18: Creating Vuforia Engine instance...
-AR: INFO: Failed to initialize COM in multi-threaded mode. Using single-threaded mode as fallback. Some features may not be available.
-AR: INFO: 2026-11-22 13:14:18: Vuforia build version: 11.4.4+1238
-AR: INFO: Driver supports CAMERA_IMAGE
-AR: INFO: Successfully opened Vuforia Driver library UnityDriver.dll
-AR: INFO: Vuforia Fusion: Detected and enabled use of an external provider
-AR: INFO: Creating Vuforia Engine instance...SUCCESS
-AR: INFO: Creating DevicePoseObserver...
-AR: INFO: Created new observer with ID '1'
-AR: INFO: Creating DevicePoseObserver...SUCCESS
-AR: INFO: Creating IlluminationObserver...
-AR: INFO: Auto-activating observer...
-AR: INFO: Activated observer with ID '2'
-AR: INFO: Auto-activating observer...DONE
-AR: INFO: Created new observer with ID '2'
-AR: INFO: Creating IlluminationObserver...SUCCESS
-AR: INFO: Destroying observer...
-AR: INFO: Destroyed observer with ID '1'
-AR: INFO: Destroying observer...SUCCESS
-AR: INFO: Destroying observer...
-AR: INFO: Destroyed observer with ID '2'
-AR: INFO: Destroying observer...SUCCESS
-AR: INFO: Destroying Vuforia Engine instance...
-AR: INFO: Destroying Vuforia Engine instance...SUCCESS
+Importing 'GUID: ce4f1441dba8af741a715c12dbe18ced - Path: Assets/Rendering/URP Assets.asset' with importer (NativeFormatImporter)
+Imported 'GUID: ce4f1441dba8af741a715c12dbe18ced' -> (Import Result ID: 'a96d94cf88f44709c6cd03a1079fb686') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=f18553fa24e4883accf4820f9ba6ad11 DependenciesID=554b6c83837826a08302f25f99d042c7 StaticDependenciesID=a469b5912f2ac026ae75ee30e9f54269 
+Refreshing native plugins compatible for Editor in 21.92 ms, found 6 plugins.
+Asset Pipeline Refresh (id=bc4d1ea9e241de8418a50f0317546aa6): Total: 0.115 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+1 URP assets included in build
+- URP Assets - Assets/Rendering/URP Assets.asset
+	 - URP Assets_Renderer - Assets/Rendering/URP Assets_Renderer.asset - UnityEngine.Rendering.Universal.UniversalRendererData
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.Rendering.Universal.URPPreprocessBuild:LogIncludedAssets (System.Collections.Generic.List`1<UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset>) (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/BuildProcessors/URPPreprocessBuild.cs:72)
+UnityEditor.Rendering.Universal.URPPreprocessBuild:OnPreprocessBuild (UnityEditor.Build.Reporting.BuildReport) (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/BuildProcessors/URPPreprocessBuild.cs:31)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass17_0:<OnBuildPreProcess>b__1 (UnityEditor.Build.IPreprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPreprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/BuildProcessors/URPPreprocessBuild.cs Line: 72)
+
+Opening scene 'Assets/Scenes/Splash.unity'
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+LightingSettings: switching bake backend from 2 to 1.
+Loaded scene 'Assets/Scenes/Splash.unity'
+	Deserialize:            344.154 ms
+	Integration:            75.094 ms
+	Integration of assets:  0.449 ms
+	Thread Wait Time:       -0.127 ms
+	Total Operation Time:   419.570 ms
+Unloading 327 unused Assets / (5.5 MB). Loaded Objects now: 10061.
+Memory consumption went from 0.70 GB to 0.70 GB.
+Total: 39.974900 ms (FindLiveObjects: 1.275900 ms CreateObjectMapping: 0.571600 ms MarkObjects: 35.381000 ms  DeleteObjects: 2.120400 ms)
+
+Opening scene 'Assets/Scenes/MainMenu.unity'
+Unloading 59 Unused Serialized files (Serialized files now loaded: 0)
+LightingSettings: switching bake backend from 2 to 1.
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+	Deserialize:            1317.355 ms
+	Integration:            79.344 ms
+	Integration of assets:  1.648 ms
+	Thread Wait Time:       -0.423 ms
+	Total Operation Time:   1397.924 ms
+Unloading 12 unused Assets / (6.4 MB). Loaded Objects now: 12633.
+Memory consumption went from 0.69 GB to 0.69 GB.
+Total: 29.250900 ms (FindLiveObjects: 1.304000 ms CreateObjectMapping: 0.659200 ms MarkObjects: 26.642300 ms  DeleteObjects: 0.174400 ms)
+
+Opening scene 'Assets/Scenes/AR.unity'
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
+LightingSettings: switching bake backend from 2 to 1.
+Loaded scene 'Assets/Scenes/AR.unity'
+	Deserialize:            33.781 ms
+	Integration:            887.807 ms
+	Integration of assets:  0.013 ms
+	Thread Wait Time:       0.025 ms
+	Total Operation Time:   921.625 ms
+Unloading 100 unused Assets / (429.2 KB). Loaded Objects now: 12060.
+Memory consumption went from 0.73 GB to 0.73 GB.
+Total: 24.418900 ms (FindLiveObjects: 1.149500 ms CreateObjectMapping: 0.569500 ms MarkObjects: 21.899000 ms  DeleteObjects: 0.346700 ms)
+
+Opening scene 'Assets/Scenes/Vuforia.unity'
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Vuforia.unity'
+	Deserialize:            113.897 ms
+	Integration:            160.717 ms
+	Integration of assets:  0.034 ms
+	Thread Wait Time:       0.111 ms
+	Total Operation Time:   274.760 ms
+Unloading 99 unused Assets / (1.1 MB). Loaded Objects now: 11952.
+Memory consumption went from 0.71 GB to 0.71 GB.
+Total: 29.272100 ms (FindLiveObjects: 1.436300 ms CreateObjectMapping: 1.001800 ms MarkObjects: 26.172200 ms  DeleteObjects: 0.225600 ms)
+
+Opening scene 'Assets/Scenes/MainMenu.unity'
+Unloading 68 Unused Serialized files (Serialized files now loaded: 0)
+LightingSettings: switching bake backend from 2 to 1.
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+	Deserialize:            138.605 ms
+	Integration:            50.209 ms
+	Integration of assets:  1.165 ms
+	Thread Wait Time:       0.077 ms
+	Total Operation Time:   190.056 ms
+Unloading 969 unused Assets / (24.6 MB). Loaded Objects now: 12636.
+Memory consumption went from 0.71 GB to 0.69 GB.
+Total: 32.415300 ms (FindLiveObjects: 1.788900 ms CreateObjectMapping: 0.701200 ms MarkObjects: 27.804600 ms  DeleteObjects: 1.632900 ms)
+
+[ServicesCore]: To use Unity's dashboard services, you need to link your Unity project to a project ID. To do this, go to Project Settings to select your organization, select your project and then link a project ID. You also need to make sure your organization has access to the required products. Visit https://dashboard.unity3d.com to sign up.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:LogWarning (string,object)
+Unity.Services.Core.Internal.CoreLogger:LogWarning (object) (at ./Library/PackageCache/com.unity.services.core@3464cb68d709/Runtime/Core.Internal/Logging/CoreLogger.cs:15)
+Unity.Services.Core.Editor.ProjectUnlinkBuildWarning:OnPreprocessBuild (UnityEditor.Build.Reporting.BuildReport) (at ./Library/PackageCache/com.unity.services.core@3464cb68d709/Editor/Core/Build/ProjectUnlinkBuildWarning.cs:29)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass17_0:<OnBuildPreProcess>b__1 (UnityEditor.Build.IPreprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPreprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.services.core@3464cb68d709/Editor/Core/Build/ProjectUnlinkBuildWarning.cs Line: 29)
+
+[TestRunBuilder] Creating new file 'Assets/Resources/PerformanceTestRunInfo.json' (3389 bytes)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Unity.PerformanceTesting.Editor.TestRunBuilder:SaveToStorage (object,string) (at ./Library/PackageCache/com.unity.test-framework.performance@0a60b857a52e/Editor/TestRunBuilder.cs:242)
+Unity.PerformanceTesting.Editor.TestRunBuilder:OnPreprocessBuild (UnityEditor.Build.Reporting.BuildReport) (at ./Library/PackageCache/com.unity.test-framework.performance@0a60b857a52e/Editor/TestRunBuilder.cs:35)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass17_0:<OnBuildPreProcess>b__1 (UnityEditor.Build.IPreprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPreprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework.performance@0a60b857a52e/Editor/TestRunBuilder.cs Line: 242)
+
+[TestRunBuilder] Creating new file 'Assets/Resources/PerformanceTestRunSettings.json' (23 bytes)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Unity.PerformanceTesting.Editor.TestRunBuilder:SaveToStorage (object,string) (at ./Library/PackageCache/com.unity.test-framework.performance@0a60b857a52e/Editor/TestRunBuilder.cs:242)
+Unity.PerformanceTesting.Editor.TestRunBuilder:OnPreprocessBuild (UnityEditor.Build.Reporting.BuildReport) (at ./Library/PackageCache/com.unity.test-framework.performance@0a60b857a52e/Editor/TestRunBuilder.cs:38)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass17_0:<OnBuildPreProcess>b__1 (UnityEditor.Build.IPreprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPreprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework.performance@0a60b857a52e/Editor/TestRunBuilder.cs Line: 242)
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+Vuforia.EditorClasses.LicenseKeyObfuscationTask:Execute ()
+BuildObserver/<>c:<OnPreprocessBuild>b__3_0 (Vuforia.EditorClasses.VuforiaLifeCycleTask)
+System.Collections.Generic.List`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>:ForEach (System.Action`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>)
+BuildObserver:OnPreprocessBuild (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass17_0:<OnBuildPreProcess>b__1 (UnityEditor.Build.IPreprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPreprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+Vuforia.EditorClasses.LicenseKeyObfuscationTask:Execute ()
+BuildObserver/<>c:<OnPreprocessBuild>b__3_0 (Vuforia.EditorClasses.VuforiaLifeCycleTask)
+System.Collections.Generic.List`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>:ForEach (System.Action`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>)
+BuildObserver:OnPreprocessBuild (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass17_0:<OnBuildPreProcess>b__1 (UnityEditor.Build.IPreprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPreprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
+
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-24T08:23:33Z
+[Licensing::Module] License group:
+  Id: 18966799463373-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Refreshing native plugins compatible for Editor in 18.55 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=29454aba9c9c8db4183950fe84ca8fae): Total: 1.226 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=175 ms
+		Asset DB Callback time: managed=1002 ms, native=46 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1903, non-scripts=3408
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 2
+	ApplyChangesToAssetFolders: 0.236ms
+	Scan: 26.130ms
+	Collect global state as custom dependencies: 0.826ms
+	ProcessAssetsWithTransientArtifactChanges: 0.234ms
+	CategorizeAssets: 33.472ms
+	CompileScripts: 0.774ms
+	ImportOutOfDateAssets: 1.825ms (0.330ms without children)
+		ReloadNativeAssets: 0.089ms
+		UnloadImportedAssets: 0.144ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.778ms
+		ImportSchedulerStart: 0.482ms
+	PostProcessAllAssets: 1021.461ms
+		XRBuildSystem.XRAssetImported 27.096ms
+		VersionControlSettings.HiddenFilePostprocess 0.079ms
+		MonoPostProcessAllAssets: 994.027ms
+			SyncVS.PostprocessSyncProject 991.782ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.948ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.270ms
+			AssetPostProcessTaskRunner.OnPostprocessAllAssets 0.128ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.123ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.074ms
+			AssetChangedListener.OnPostprocessAllAssets 0.057ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 27.618ms
+	GatherAllCurrentPrimaryImportResultRevisions: 2.228ms
+	UnloadStreamsBegin: 0.197ms
+	PersistCurrentRevisions: 0.245ms
+	Untracked: 99.144ms
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+Vuforia.EditorClasses.LicenseKeyObfuscationTask:Execute ()
+BuildObserver/<>c:<OnPreprocessBuild>b__3_0 (Vuforia.EditorClasses.VuforiaLifeCycleTask)
+System.Collections.Generic.List`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>:ForEach (System.Action`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>)
+BuildObserver:OnPreprocessBuild (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass17_0:<OnBuildPreProcess>b__1 (UnityEditor.Build.IPreprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPreprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+Vuforia.EditorClasses.LicenseKeyObfuscationTask:Execute ()
+BuildObserver/<>c:<OnPreprocessBuild>b__3_0 (Vuforia.EditorClasses.VuforiaLifeCycleTask)
+System.Collections.Generic.List`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>:ForEach (System.Action`1<Vuforia.EditorClasses.VuforiaLifeCycleTask>)
+BuildObserver:OnPreprocessBuild (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass17_0:<OnBuildPreProcess>b__1 (UnityEditor.Build.IPreprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPreprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 898]
+
+Importing 'GUID: 00000000000000006100000000000000 - Path: ProjectSettings/GraphicsSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000006100000000000000' -> (Import Result ID: '3c5272d66184f5980d9ba58c68c885f1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a2dcdb8bc9503711bc0f2e2d72cfd36c DependenciesID=89af4d94c96eeae2c1e08a35c50a9fdf StaticDependenciesID=71845c43451cffa9909181b6ae16a01d 
+Importing 'GUID: 0000000000000000a100000000000000 - Path: ProjectSettings/UnityConnectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000a100000000000000' -> (Import Result ID: '219a9560f45f769eda32f2bd187fb2a5') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a2c5944bc70168a38041609ba26dc022 DependenciesID=3cf31ff4f4faf56c5bef2638c035c412 StaticDependenciesID=cee0294f43cb4089663ae1557c5782ec 
+Importing 'GUID: 62e0da805e8b67b41b65e297b44c5d46 - Path: Assets/UniversalRenderPipelineGlobalSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 62e0da805e8b67b41b65e297b44c5d46' -> (Import Result ID: '432a34a73975134babaa850a5e7378d1') in 0.048 seconds [static dependencies only]. Details - ImportResultOutputID=1bb78052cd886217e0f041c1f2b6d784 DependenciesID=48b7e5908b90d91e2528b9103da8da87 StaticDependenciesID=7052c01e054ae0cee1d50b3585c8d534 
+Importing 'GUID: 9322cafd20fe65e4bb98d368d3eda328 - Path: Assets/Resources/VuforiaConfiguration.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 9322cafd20fe65e4bb98d368d3eda328' -> (Import Result ID: '512c14cfd43c6674a1c1a40ea44cf146') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5a5e23e6c3850bceb2c7e49f6d246912 DependenciesID=845ae0654e90e91d7582161e5ae95db2 StaticDependenciesID=6f9c54dc2a8556c61b7fe2bad1b15abb 
+Refreshing native plugins compatible for Editor in 14.85 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=e405e9af518342d4e9b5062d46c121d9): Total: 0.587 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=4 (actual=4, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=548 ms
+		Asset DB Callback time: managed=17 ms, native=20 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1903, non-scripts=3408
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.108ms
+	Scan: 11.211ms
+	Collect global state as custom dependencies: 0.570ms
+	OnSourceAssetsModified: 0.052ms
+	ProcessAssetsWithTransientArtifactChanges: 0.102ms
+	CategorizeAssets: 29.651ms
+	ImportOutOfDateAssets: 502.135ms (0.302ms without children)
+		ImportManagerImport: 500.396ms (1.063ms without children)
+			UpdateCategorizedAssets: 0.148ms
+		ReloadNativeAssets: 0.061ms
+		UnloadImportedAssets: 0.223ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.858ms
+		ImportSchedulerStart: 0.279ms
+	PostProcessAllAssets: 22.833ms
+		XRBuildSystem.XRAssetImported 4.308ms
+		MonoPostProcessAllAssets: 17.820ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 13.087ms
+			SyncVS.PostprocessSyncProject 1.139ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 1.128ms
+			AssetChangedListener.OnPostprocessAllAssets 0.398ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.306ms
+			AssetPostprocessorProxy.OnPostprocessAllAssets 0.260ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.209ms
+			PostProcessor.OnPostprocessAllAssets 0.153ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.112ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.102ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.086ms
+			AssetPostProcessTaskRunner.OnPostprocessAllAssets 0.075ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.072ms
+	PostAssetChangesProfiler: 15.571ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.249ms
+	PersistCurrentRevisions: 0.301ms
+	Untracked: 4.079ms
+
+NullReferenceException: Object reference not set to an instance of an object
+  at Vuforia.EditorClasses.UnityPackageManagerUtility.GetRequestResult (UnityEditor.PackageManager.Requests.ListRequest listRequest, System.Collections.Generic.Dictionary`2[TKey,TValue] packageVersionMap) [0x0002b] in <d76b2544307a4664bb998794dc0a5469>:0 
+  at Vuforia.EditorClasses.UnityPackageManagerUtility.ArePackagesInstalled (System.Collections.Generic.Dictionary`2[TKey,TValue] packageVersionMap) [0x00007] in <d76b2544307a4664bb998794dc0a5469>:0 
+  at Vuforia.EditorClasses.CheckForExternalARCorePackagesTask.Execute () [0x0000f] in <d76b2544307a4664bb998794dc0a5469>:0 
+  at BuildObserver+<>c.<OnPreprocessBuild>b__3_0 (Vuforia.EditorClasses.VuforiaLifeCycleTask t) [0x00000] in <d76b2544307a4664bb998794dc0a5469>:0 
+  at System.Collections.Generic.List`1[T].ForEach (System.Action`1[T] action) [0x0001e] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 
+  at BuildObserver.OnPreprocessBuild (UnityEditor.Build.Reporting.BuildReport report) [0x00000] in <d76b2544307a4664bb998794dc0a5469>:0 
+  at UnityEditor.Build.BuildPipelineInterfaces+<>c__DisplayClass17_0.<OnBuildPreProcess>b__1 (UnityEditor.Build.IPreprocessBuildWithReport bpp) [0x0001c] in <2194b77af8ea43e69caba13ba778a69a>:0 
+  at UnityEditor.Build.BuildPipelineInterfaces.InvokeCallbackInterfacesPair[T1,T2] (System.Collections.Generic.List`1[T] oneInterfaces, System.Action`1[T] invocationOne, System.Collections.Generic.List`1[T] twoInterfaces, System.Action`1[T] invocationTwo, System.Boolean exitOnFailure) [0x000b9] in <2194b77af8ea43e69caba13ba778a69a>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+UnityEngine.DebugLogHandler:Internal_LogException_Injected(Exception, IntPtr)
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair(List`1, Action`1, List`1, Action`1, Boolean)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess(BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal_Injected(String[], ManagedSpanWrapper&, ManagedSpanWrapper&, BuildTargetGroup, BuildTarget, Int32, BuildOptions, String[], String[], Boolean)
+UnityEditor.BuildPipeline:BuildPlayerInternal(String[], String, String, BuildTargetGroup, BuildTarget, Int32, BuildOptions, String[], String[], Boolean)
+UnityEditor.BuildPipeline:BuildPlayerFromUI(BuildPlayerOptions, Boolean)
+UnityEditor.DefaultBuildMethods:BuildPlayer(BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods(Boolean, BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods(Boolean, BuildOptions)
+UnityEditor.Build.Profile.<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions()
+
+InAppPurchasing: This project is not linked to a Unity Cloud project, so it has no Google Play license key. Link it in Project Settings > Services > In-App Purchasing, then enter your Google Play license key in your cloud project settings so Google Play transactions can be verified. To hide this warning, check "Ignore Google license key warning in the editor logs" in Project Settings > Services > In-App Purchasing > Google Play.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:LogWarning (string,object)
+UnityEngine.Purchasing.LoggerExtensions:LogIAPWarning (UnityEngine.ILogger,string) (at ./Library/PackageCache/com.unity.purchasing@215c35b51cf4/Runtime/Utilities/LoggerExtensions.cs:31)
+UnityEditor.Purchasing.BuildPreprocessor:WarnIfGoogleLicenseKeyIsMissing () (at ./Library/PackageCache/com.unity.purchasing@215c35b51cf4/Editor/BuildPreprocessor.cs:102)
+UnityEditor.Purchasing.BuildPreprocessor:OnPreprocessPlayerBuild (UnityEditor.BuildTarget) (at ./Library/PackageCache/com.unity.purchasing@215c35b51cf4/Editor/BuildPreprocessor.cs:44)
+UnityEditor.Purchasing.BuildPreprocessor:OnPreprocessBuild (UnityEditor.Build.BuildCallbackContext) (at ./Library/PackageCache/com.unity.purchasing@215c35b51cf4/Editor/BuildPreprocessor.cs:22)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcessWithContext (UnityEditor.Build.BuildCallbackContext)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.purchasing@215c35b51cf4/Runtime/Utilities/LoggerExtensions.cs Line: 31)
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/MonoManager.asset"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:SaveAssetIfDirty (UnityEngine.GUID)
+UnityEditor.AssetDatabase:SaveAssetIfDirty (UnityEngine.Object)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:GetSupportedShaderFeaturesFromAssets (System.Collections.Generic.List`1<UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset>&,System.Collections.Generic.List`1<UnityEditor.Rendering.Universal.ShaderFeatures>&,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:601)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:HandleEnabledShaderStripping () (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:539)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:GatherShaderFeatures () (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:311)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:OnPreprocessBuild (UnityEditor.Build.BuildCallbackContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:260)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcessWithContext (UnityEditor.Build.BuildCallbackContext)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs line 539]
+
+Serialized files [version 17] before 2019.1 are deprecated. Open and re-save the file: "Library/AnnotationManager"
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:SaveAssetIfDirty (UnityEngine.GUID)
+UnityEditor.AssetDatabase:SaveAssetIfDirty (UnityEngine.Object)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:GetSupportedShaderFeaturesFromAssets (System.Collections.Generic.List`1<UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset>&,System.Collections.Generic.List`1<UnityEditor.Rendering.Universal.ShaderFeatures>&,bool) (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:601)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:HandleEnabledShaderStripping () (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:539)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:GatherShaderFeatures () (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:311)
+UnityEditor.Rendering.Universal.ShaderBuildPreprocessor:OnPreprocessBuild (UnityEditor.Build.BuildCallbackContext) (at ./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs:260)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcessWithContext (UnityEditor.Build.BuildCallbackContext)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayerFromUI (UnityEditor.BuildPlayerOptions,bool)
+UnityEditor.BuildPlayerWindow/DefaultBuildMethods:BuildPlayer (UnityEditor.BuildPlayerOptions)
+UnityEditor.BuildPlayerWindow:CallBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileModuleUtil:CallInternalBuildMethods (bool,UnityEditor.BuildOptions)
+UnityEditor.Build.Profile.BuildProfileWindow/<>c__DisplayClass55_0:<OnBuildButtonClicked>b__0 ()
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+[./Library/PackageCache/com.unity.render-pipelines.universal@8457e85b8184/Editor/ShaderBuildPreprocessor.cs line 539]
+
+Importing 'GUID: ce4f1441dba8af741a715c12dbe18ced - Path: Assets/Rendering/URP Assets.asset' with importer (NativeFormatImporter)
+Imported 'GUID: ce4f1441dba8af741a715c12dbe18ced' -> (Import Result ID: 'a96d94cf88f44709c6cd03a1079fb686') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=f18553fa24e4883accf4820f9ba6ad11 DependenciesID=554b6c83837826a08302f25f99d042c7 StaticDependenciesID=a469b5912f2ac026ae75ee30e9f54269 
+Refreshing native plugins compatible for Editor in 18.37 ms, found 6 plugins.
+Asset Pipeline Refresh (id=2e43a98a2f78f1245989fd7cd678db3c): Total: 0.054 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-NXBV-9ND8-RJXT-WZ62-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2026-12-24T08:23:33Z
+[Licensing::Module] License group:
+  Id: 18966799463373-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Reporting tool paths:
+ JDK: 'C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK'
+ Android SDK: 'C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK'
+ Android NDK: 'C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\NDK'
+ Gradle: 'C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\Tools\gradle' (Gradle Version: '9.1.0' Android Plugin Version: '9.0.0')
+Android PostProcess task "Checking prerequisites" took 35.8902 ms
+Android PostProcess task "Detect Java Development Kit (JDK)" took 0.6673 ms
